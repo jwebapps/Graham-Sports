@@ -51,6 +51,64 @@ window.GRAHAM_SCHEDULES = {
     ['2026-09-23T16:00:00',false,'VAL Meet','Cupertino Field'],
     ['2026-09-30T16:00:00',false,'VAL Meet','Kennedy Field'],
     ['2026-10-07T16:00:00',false,'League Finals','Miller Field']
+  ]},
+  bv8: {label:"8th Boys Volleyball", sourceUrl:"https://valleyal.org/schedule/731404/8th-grade", games:[
+    ["2026-12-15T16:00:00-08:00",true,"Hyde Lions","Graham Gym","https://maps.google.com/maps?li=rwp&q=1175%20Castro%20Street%2CMountain%20View%2CCA%2094040"],
+    ["2026-12-16T16:00:00-08:00",true,"Cupertino Bears","Graham Gym","https://maps.google.com/maps?li=rwp&q=1175%20Castro%20Street%2CMountain%20View%2CCA%2094040"],
+    ["2027-01-05T16:00:00-08:00",true,"Lawson Lightning","Graham Gym","https://maps.google.com/maps?li=rwp&q=1175%20Castro%20Street%2CMountain%20View%2CCA%2094040"],
+    ["2027-01-07T16:00:00-08:00",false,"Miller Mustangs","Miller Gym","https://maps.google.com/maps?li=rwp&q=6151%20Rainbow%20Drive%2CSan%20Jose%2CCA%2095129"],
+    ["2027-01-12T16:00:00-08:00",true,"Columbia Bulldogs","Graham Gym","https://maps.google.com/maps?li=rwp&q=1175%20Castro%20Street%2CMountain%20View%2CCA%2094040"],
+    ["2027-01-14T16:00:00-08:00",false,"Egan Vikings","Egan Gym","https://maps.google.com/maps?li=rwp&q=100%20West%20Portola%20Avenue%2CLos%20Altos%2CCA%2094022"],
+    ["2027-01-20T16:00:00-08:00",false,"Sunnyvale Spartans","Sunnyvale Gym","https://maps.google.com/maps?li=rwp&q=1080%20Mango%20Avenue%2CSunnyvale%2CCA%2094087"],
+    ["2027-01-21T16:00:00-08:00",false,"Kennedy Cougars","Kennedy Gym","https://maps.google.com/maps?li=rwp&q=821%20Bubb%20Road%2CCupertino%2CCA%2095014"],
+    ["2027-01-26T16:00:00-08:00",true,"Blach Falcons","Graham Gym","https://maps.google.com/maps?li=rwp&q=1175%20Castro%20Street%2CMountain%20View%2CCA%2094040"],
+    ["2027-01-28T16:00:00-08:00",false,"Crittenden Panthers","Crittenden Gym","https://www.google.com/maps/place/Crittenden+Middle+School/@37.4116374,-122.0876605,17z/data=!3m1!4b1!4m5!3m4!1s0x808fb0ab6f134b61:0x618b62e4a338b0ee!8m2!3d37.4116949!4d-122.0854705"]
+  ]},
+  bv7: {label:"7th Boys Volleyball", sourceUrl:"https://valleyal.org/schedule/731405/7th-grade", games:[
+    ["2026-12-15T16:00:00-08:00",false,"Hyde Lions","Hyde Gym","https://maps.google.com/maps?li=rwp&q=19325%20Bollinger%20Road%2CCupertino%2CCA%2095014"],
+    ["2026-12-16T17:00:00-08:00",false,"Cupertino Bears","CMS Event Cent.","https://maps.google.com/maps?li=rwp&q=1650%20Bernardo%20Dr.%2CSunnyvale%2CCA%2094087"],
+    ["2027-01-05T16:00:00-08:00",false,"Lawson Lightning","Lawson Gym","https://maps.google.com/maps?li=rwp&q=10401%20Vista%20Drive%2CCupertino%2CCA%2095014"],
+    ["2027-01-07T16:00:00-08:00",true,"Miller Mustangs","Graham Gym","https://maps.google.com/maps?li=rwp&q=1175%20Castro%20Street%2CMountain%20View%2CCA%2094040"],
+    ["2027-01-12T16:00:00-08:00",false,"Columbia Bulldogs","Columbia Gym","https://maps.google.com/maps?li=rwp&q=739%20Morse%20Avenue%2CSunnyvale%2CCA%2094085"],
+    ["2027-01-14T16:00:00-08:00",true,"Egan Vikings","Graham Gym","https://maps.google.com/maps?li=rwp&q=1175%20Castro%20Street%2CMountain%20View%2CCA%2094040"],
+    ["2027-01-20T16:00:00-08:00",true,"Sunnyvale Spartans","Graham Gym","https://maps.google.com/maps?li=rwp&q=1175%20Castro%20Street%2CMountain%20View%2CCA%2094040"],
+    ["2027-01-21T16:00:00-08:00",true,"Kennedy Cougars","Graham Gym","https://maps.google.com/maps?li=rwp&q=1175%20Castro%20Street%2CMountain%20View%2CCA%2094040"],
+    ["2027-01-26T16:00:00-08:00",false,"Blach Falcons","Blach Gym","https://maps.google.com/maps?li=rwp&q=1120%20Covington%20Road%2CLos%20Altos%2CCA%2094024"],
+    ["2027-01-28T16:00:00-08:00",true,"Crittenden Panthers","Graham Gym","https://maps.google.com/maps?li=rwp&q=1175%20Castro%20Street%2CMountain%20View%2CCA%2094040"]
+  ]},
+  bv6: {label:"6th Boys Volleyball", sourceUrl:"https://valleyal.org/schedule/731406/6th-grade", games:[
+    ["2026-12-15T16:00:00-08:00",true,"Hyde Lions","Graham Court 2","https://maps.google.com/maps?li=rwp&q=1175%20Castro%20St.%2CMountain%20View%2CCA%2094040"],
+    ["2026-12-16T16:00:00-08:00",false,"Cupertino Bears","CMS Event Cent.","https://maps.google.com/maps?li=rwp&q=1650%20Bernardo%20Dr.%2CSunnyvale%2CCA%2094087"],
+    ["2027-01-05T16:00:00-08:00",true,"Lawson Lightning","Graham Court 2","https://maps.google.com/maps?li=rwp&q=1175%20Castro%20St.%2CMountain%20View%2CCA%2094040"],
+    ["2027-01-07T16:00:00-08:00",true,"Miller Mustangs","Graham Court 2","https://maps.google.com/maps?li=rwp&q=1175%20Castro%20St.%2CMountain%20View%2CCA%2094040"],
+    ["2027-01-12T16:00:00-08:00",false,"Columbia Bulldogs","Col.. Court 2","https://maps.google.com/maps?li=rwp&q=739%20Morse%20Ave%2CSunnyvale%2CCA%2094085"],
+    ["2027-01-20T16:00:00-08:00",true,"Sunnyvale Spartans","Graham Court 2","https://maps.google.com/maps?li=rwp&q=1175%20Castro%20St.%2CMountain%20View%2CCA%2094040"],
+    ["2027-01-21T17:00:00-08:00",false,"Kennedy Cougars","Kennedy Gym","https://maps.google.com/maps?li=rwp&q=821%20Bubb%20Road%2CCupertino%2CCA%2095014"],
+    ["2027-01-28T16:00:00-08:00",false,"Crittenden Panthers","Critt.. Court 2","https://maps.google.com/maps?li=rwp&q=1701%20Rock%20St%2CMountain%20View%2CCA%2094043"]
+  ]},
+  gs78: {label:"7th/8th Girls Soccer", sourceUrl:"https://valleyal.org/schedule/731407/7th8th-grade", games:[
+    ["2026-12-15T16:00:00-08:00",true,"Hyde Lions","Graham Field","https://maps.google.com/maps?li=rwp&q=1175%20Castro%20Street%2CMountain%20View%2CCA%2094040"],
+    ["2026-12-16T16:00:00-08:00",true,"Cupertino Bears","Graham Field","https://maps.google.com/maps?li=rwp&q=1175%20Castro%20Street%2CMountain%20View%2CCA%2094040"],
+    ["2027-01-05T16:00:00-08:00",true,"Lawson Lightning","Graham Field","https://maps.google.com/maps?li=rwp&q=1175%20Castro%20Street%2CMountain%20View%2CCA%2094040"],
+    ["2027-01-07T16:00:00-08:00",false,"Miller Mustangs","Miller Field","https://maps.google.com/maps?li=rwp&q=6151%20Rainbow%20Drive%2CSan%20Jose%2CCA%2095129"],
+    ["2027-01-12T16:00:00-08:00",true,"Columbia Bulldogs","Graham Field","https://maps.google.com/maps?li=rwp&q=1175%20Castro%20Street%2CMountain%20View%2CCA%2094040"],
+    ["2027-01-14T16:00:00-08:00",false,"Egan Vikings","Egan Field","https://maps.google.com/maps?li=rwp&q=100%20West%20Portola%20Avenue%2CLos%20Altos%2CCA%2094022"],
+    ["2027-01-20T16:00:00-08:00",false,"Sunnyvale Spartans","Sunnyvale Field","https://maps.google.com/maps?li=rwp&q=1080%20Mango%20Avenue%2CSunnyvale%2CCA%2094087"],
+    ["2027-01-21T16:00:00-08:00",false,"Kennedy Cougars","Kennedy Field","https://maps.google.com/maps?li=rwp&q=821%20Bubb%20Road%2CCupertino%2CCA%2095014"],
+    ["2027-01-26T16:00:00-08:00",true,"Blach Falcons","Graham Field","https://maps.google.com/maps?li=rwp&q=1175%20Castro%20Street%2CMountain%20View%2CCA%2094040"],
+    ["2027-01-28T16:00:00-08:00",false,"Crittenden Panthers","Critt.. Field","https://maps.google.com/maps?li=rwp&q=1701%20Rock%20Street%2CMountain%20View%2CCA%2094043"]
+  ]},
+  gs67: {label:"6th/7th Girls Soccer", sourceUrl:"https://valleyal.org/schedule/731408/6th7th-grade", games:[
+    ["2026-12-15T16:00:00-08:00",false,"Hyde Lions","Hyde Field","https://maps.google.com/maps?li=rwp&q=19325%20Bollinger%20Road%2CCupertino%2CCA%2095014"],
+    ["2026-12-16T16:00:00-08:00",false,"Cupertino Bears","Cupertino Field","https://maps.google.com/maps?li=rwp&q=1650%20Bernardo%20Dr.%2CSunnyvale%2CCA%2094087"],
+    ["2027-01-05T16:00:00-08:00",false,"Lawson Lightning","Lawson Field","https://maps.google.com/maps?li=rwp&q=10401%20Vista%20Drive%2CCupertino%2CCA%2095014"],
+    ["2027-01-07T16:00:00-08:00",true,"Miller Mustangs","Graham Field","https://maps.google.com/maps?li=rwp&q=1175%20Castro%20Street%2CMountain%20View%2CCA%2094040"],
+    ["2027-01-12T16:00:00-08:00",false,"Columbia Bulldogs","Columbia Field","https://maps.google.com/maps?li=rwp&q=739%20Morse%20Avenue%2CSunnyvale%2CCA%2094085"],
+    ["2027-01-14T16:00:00-08:00",true,"Egan Vikings","Graham Field","https://maps.google.com/maps?li=rwp&q=1175%20Castro%20Street%2CMountain%20View%2CCA%2094040"],
+    ["2027-01-20T16:00:00-08:00",true,"Sunnyvale Spartans","Graham Field","https://maps.google.com/maps?li=rwp&q=1175%20Castro%20Street%2CMountain%20View%2CCA%2094040"],
+    ["2027-01-21T16:00:00-08:00",true,"Kennedy Cougars","Graham Field","https://maps.google.com/maps?li=rwp&q=1175%20Castro%20Street%2CMountain%20View%2CCA%2094040"],
+    ["2027-01-26T16:00:00-08:00",false,"Blach Falcons","Blach Field","https://maps.google.com/maps?li=rwp&q=1120%20Covington%20Road%2CLos%20Altos%2CCA%2094024"],
+    ["2027-01-28T16:00:00-08:00",true,"Crittenden Panthers","Graham Field","https://maps.google.com/maps?li=rwp&q=1175%20Castro%20Street%2CMountain%20View%2CCA%2094040"]
   ]}
 };
 
@@ -80,6 +138,7 @@ function valLocationForVenue(venue) {
   const v = String(venue || '').trim();
   // Explicit aliases first.
   if (/^CMS\b/i.test(v)) return window.VAL_LOCATIONS.CMS;
+  if (/^Col\.\./i.test(v)) return window.VAL_LOCATIONS.Columbia;
   if (/^Critt/i.test(v)) return window.VAL_LOCATIONS.Crittenden;
   if (/Lawson Softball|Collins/i.test(v)) return window.VAL_LOCATIONS.Collins;
   if (/Redwood|Saratoga/i.test(v)) return window.VAL_LOCATIONS.Redwood;
@@ -93,14 +152,15 @@ function valLocationForVenue(venue) {
 for (const [id, team] of Object.entries(window.GRAHAM_SCHEDULES)) {
   team.id = id;
   team.team = 'Graham Bears';
-  team.games = (team.games || []).map(([date,home,opp,venue]) => {
+  team.games = (team.games || []).map(([date,home,opp,venue,leagueVenueUrl]) => {
     const loc = valLocationForVenue(venue);
     return {
       date, home, opp, venue,
       venueName: loc?.name || venue,
       venueAddress: loc?.address || '',
-      venueUrl: loc?.address ? 'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(loc.address)+'&travelmode=driving' : '',
-      locationSourceUrl:'https://www.valleyal.org/locations',
+      venueUrl: leagueVenueUrl || (loc?.address ? 'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(loc.address)+'&travelmode=driving' : ''),
+      locationSourceUrl: leagueVenueUrl ? team.sourceUrl : 'https://www.valleyal.org/locations',
+      ...(leagueVenueUrl ? {timeZone:'America/Los_Angeles'} : {}),
       us:null, them:null, status:'scheduled', eventType:id==='xc'?'meet':'game'
     };
   });

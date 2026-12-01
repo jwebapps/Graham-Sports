@@ -417,29 +417,41 @@
 
 <script src="static-schedules.js"></script>
 <script>
-const teamOptions = [
+const fallTeams = [
   ['bb8','8th Boys Basketball'],
   ['bb7','7th Boys Basketball'],
   ['bb6','6th Boys Basketball'],
   ['softball','Girls Softball'],
   ['xc','Cross Country']
 ];
+const winterTeams = [
+  ['bv8','8th Boys Volleyball'], ['bv7','7th Boys Volleyball'], ['bv6','6th Boys Volleyball'],
+  ['gs78','7th/8th Girls Soccer'], ['gs67','6th/7th Girls Soccer']
+];
+const teamOptions = [...fallTeams, ...winterTeams];
+const winterTeamIds = new Set(winterTeams.map(([id]) => id));
 const validTeamIds = new Set(teamOptions.map(([id]) => id));
+const pacific = 'America/Los_Angeles';
+const winterStart = Date.parse('2026-12-07T00:00:00-08:00');
+const winterEnd = Date.parse('2027-02-05T00:00:00-08:00');
+const showWinterByDefault = Date.now() >= winterStart && Date.now() < winterEnd;
+const seasonForTeam = id => winterTeamIds.has(id) ? 3 : 1;
 const urlParams = new URLSearchParams(window.location.search);
 const urlTeam = urlParams.get('team');
 const urlView = urlParams.get('view');
 const savedTeam = localStorage.getItem('team');
-const initialTeam = validTeamIds.has(urlTeam) ? urlTeam : (validTeamIds.has(savedTeam) ? savedTeam : 'bb7');
+const initialTeam = validTeamIds.has(urlTeam) ? urlTeam : (validTeamIds.has(savedTeam) ? savedTeam : 'bv7');
 const state = { selected:initialTeam, appView:(urlView==='fans'?'fans':'team'), payload:null, loading:false, error:null, scheduleFilter:'all', requestSeq:0, abort:null };
-let teamsSeasonTab=1;
+let teamsSeasonTab=seasonForTeam(initialTeam);
 localStorage.setItem('team',initialTeam);
 if(urlTeam!==initialTeam || (state.appView==='fans' && urlView!=='fans')){const url=new URL(location.href);url.searchParams.set('team',initialTeam);if(state.appView==='fans')url.searchParams.set('view','fans');history.replaceState(null,'',url)}
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const fmtTime = iso => new Date(iso).toLocaleTimeString([], {hour:'numeric',minute:'2-digit'});
-const fmtLong = iso => new Date(iso).toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric',year:'numeric'});
-const dparts = iso => {const d=new Date(iso);return {dow:d.toLocaleDateString(undefined,{weekday:'short'}),day:d.getDate(),mon:d.toLocaleDateString(undefined,{month:'short'})}};
-const monthKey = iso => new Date(iso).toLocaleDateString(undefined,{month:'long',year:'numeric'});
+const fmtTime = (iso,timeZone) => new Date(iso).toLocaleTimeString([], {hour:'numeric',minute:'2-digit',...(timeZone?{timeZone,timeZoneName:'short'}:{})});
+const fmtLong = (iso,timeZone) => new Date(iso).toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric',year:'numeric',timeZone});
+const dparts = (iso,timeZone) => {const d=new Date(iso);return {dow:d.toLocaleDateString(undefined,{weekday:'short',timeZone}),day:d.toLocaleDateString(undefined,{day:'numeric',timeZone}),mon:d.toLocaleDateString(undefined,{month:'short',timeZone})}};
+const monthKey = (iso,timeZone) => new Date(iso).toLocaleDateString(undefined,{month:'long',year:'numeric',timeZone});
+const zoneFor = id => winterTeamIds.has(id) ? pacific : undefined;
 function selectedLabel(){return teamOptions.find(x=>x[0]===state.selected)?.[1]||state.selected}
 function record(games,standings=[]){const row=(standings||[]).find(x=>/Graham/i.test(x.team||''));if(row)return {w:Number(row.w)||0,l:Number(row.l)||0,t:Number(row.t)||0};let w=0,l=0,t=0;games.filter(g=>g.status==='final').forEach(g=>{const r=String(g.result||'').toUpperCase();if(r==='W')w++;else if(r==='L')l++;else if(r==='T')t++;else if(g.us!=null&&g.them!=null){if(g.us>g.them)w++;else if(g.us<g.them)l++;else t++}});return {w,l,t}}
 function directions(g){
@@ -451,7 +463,8 @@ function pct(r){const n=r.w+r.l+r.t;return n?((r.w+.5*r.t)/n).toFixed(3).replace
 function shortTeam(){return selectedLabel().replace('Basketball','BB').replace('Volleyball','VB').replace('Cross Country','XC').replace('Track & Field','Track')}
 function venueShort(v){return (v||'Venue TBD').replace('Middle School','MS').replace('Graham Middle School','Graham MS')}
 function gameRow(g){
-  const p=dparts(g.date),final=g.status==='final';
+  const timeZone=zoneFor(state.selected);
+  const p=dparts(g.date,timeZone),final=g.status==='final';
   const outcome=final?(String(g.result||'').toUpperCase()||(g.us>g.them?'W':g.us<g.them?'L':'T')):'';
   const hasNumericScore=final&&g.us!=null&&g.them!=null;
   const pastUnscored=!final && isPastGame(g);
@@ -459,7 +472,7 @@ function gameRow(g){
   return `<div class="game">
     <div class="datebox"><div class="mon">${p.mon}</div><div class="day">${p.day}</div><div class="dow">${p.dow}</div></div>
     <div class="homeaway-icon ${g.home?'home':''}">${g.home?'⌂':'@'}</div>
-    <div><div class="opponent">${esc(g.opp)}</div><div class="small">${fmtTime(g.date)} · ${esc(venueShort(g.venue))}</div></div>
+    <div><div class="opponent">${esc(g.opp)}</div><div class="small">${fmtTime(g.date,timeZone)} · ${timeZone?`<a href="${esc(directions(g))}" target="_blank" rel="noopener">${esc(venueShort(g.venue))}</a>`:esc(venueShort(g.venue))}</div></div>
     <div>${hasNumericScore?`<div class="score">${g.us}–${g.them}</div>`:''}<span class="${badgeClass}">${final?outcome:(pastUnscored?'Past':(g.home?'Home':'Away'))}</span></div>
   </div>`;
 }
@@ -537,6 +550,7 @@ function sortedGames(games){
 }
 
 function renderHero(p,next,r){
+  const timeZone=zoneFor(p.id);
   if(!next)return `<div class="section-kicker"><span class="icon">▣</span>Season status</div><div class="hero"><div class="sport-ribbon">${esc(p.label)}</div><div class="school-name">Graham Bears</div><div class="matchup">Season complete</div><div class="record"><div class="record-label">Final record</div><div class="record-value">${r.w}-${r.l}</div></div></div>`;
   return `<div class="section-kicker"><span class="icon">▣</span>Next Game</div>
     <div class="hero">
@@ -546,8 +560,8 @@ function renderHero(p,next,r){
           <div class="school-name">Graham Bears</div>
           <div class="matchup"><span class="vs">${next.home?'VS.':'AT'}</span> ${esc(next.opp)}</div>
           <div class="game-meta">
-            <div class="meta-row"><span class="meta-ico">▣</span><span>${fmtLong(next.date)}</span></div>
-            <div class="meta-row"><span class="meta-ico">◷</span><span>${fmtTime(next.date)}</span></div>
+            <div class="meta-row"><span class="meta-ico">▣</span><span>${fmtLong(next.date,timeZone)}</span></div>
+            <div class="meta-row"><span class="meta-ico">◷</span><span>${fmtTime(next.date,timeZone)}</span></div>
             <div class="meta-row"><span class="meta-ico">⌖</span><span>${esc(next.venue||'Venue TBD')}</span></div>
           </div>
         </div>
@@ -563,7 +577,7 @@ function renderHome(){
   const next=upcoming[0]||null,r=record(p.games,p.standings);
   $('#home').innerHTML=`${state.error?`<div class="error-note">Using saved data because the latest results file could not be loaded: ${esc(state.error)}</div>`:''}
     ${renderHero(p,next,r)}
-    <div class="section"><div class="section-head"><h2 class="section-title">Practice</h2></div>${practiceMarkup(p)}</div>
+    <div class="section"><div class="section-head"><h2 class="section-title">Practice</h2></div>${winterTeamIds.has(p.id)?winterPracticeMarkup():practiceMarkup(p)}</div>
     <div class="section"><div class="section-head"><h2 class="section-title">Upcoming Games</h2><button class="linkish" onclick="go('schedule')">View full schedule ›</button></div>${upcoming.length?`<div class="game-list">${upcoming.slice(0,4).map(gameRow).join('')}</div>`:'<div class="empty">No upcoming games are currently listed.</div>'}</div>
     <div class="section"><div class="section-head"><h2 class="section-title">League Standings</h2><button class="linkish" onclick="go('standings')">Full standings ›</button></div>${standingsMarkup((p.standings||[]).slice(0,5))}</div>
     <div class="sync-note">Schedule is preloaded in the app${p.resultsSyncedAt?` · results updated ${new Date(p.resultsSyncedAt).toLocaleString()}`:''}${p.sourceUrl?` · <a href="${esc(p.sourceUrl)}" target="_blank" rel="noopener">VAL results source</a>`:''}${p.detailsUrl?` · <a href="${esc(p.detailsUrl)}" target="_blank" rel="noopener">XC schedule doc</a>`:''}</div>`;
@@ -571,7 +585,7 @@ function renderHome(){
 function renderSchedule(){
   const p=state.payload;if(!p)return;
   const games=sortedGames(p.games.filter(g=>state.scheduleFilter==='all'||(state.scheduleFilter==='upcoming'?isUpcomingGame(g):isPastGame(g))));
-  const groups={};games.forEach(g=>(groups[monthKey(g.date)] ||= []).push(g));
+  const groups={};games.forEach(g=>(groups[monthKey(g.date,zoneFor(p.id))] ||= []).push(g));
   $('#schedule').innerHTML=`<div class="sub-header"><div class="sub-title">Schedule</div></div>
     <button class="calendar-team-btn" onclick="openCalendarMenu()">＋ Add Team Calendar</button>
     <div class="filter-tabs">${[['all','All Games'],['upcoming','Upcoming'],['completed','Completed']].map(([id,label])=>`<button class="filter-tab ${state.scheduleFilter===id?'active':''}" onclick="setFilter('${id}')">${label}</button>`).join('')}</div>
@@ -584,42 +598,60 @@ function renderStandings(){
 }
 
 const seasonPlaceholders={
-  1:{label:'Season 1',dates:'Aug 24 – Oct 7, 2026',begins:'Current season',sports:['Cross Country','8th / 7th / 6th Boys Basketball','Girls Softball']},
+  1:{label:'Season 1',dates:'Aug 24 – Oct 7, 2026',begins:'Fall season',sports:['Cross Country','8th / 7th / 6th Boys Basketball','Girls Softball']},
   2:{label:'Season 2',dates:'Oct 12 – Dec 3, 2026',begins:'Begins October 12',sports:['Wrestling','8th Girls Volleyball','7th Girls Volleyball','6th Girls Volleyball']},
   3:{label:'Season 3',dates:'Dec 7, 2026 – Feb 4, 2027',begins:'Begins December 7',sports:['8th Boys Volleyball','7th Boys Volleyball','6th Boys Volleyball','7th/8th Girls Soccer','6th/7th Girls Soccer']},
   4:{label:'Season 4',dates:'Feb 8 – Apr 1, 2027',begins:'Begins February 8',sports:['8th Girls Basketball','7th Girls Basketball','6th Girls Basketball','7th/8th Boys Soccer','6th/7th Boys Soccer']},
   5:{label:'Season 5',dates:'Apr 5 – May 12, 2027',begins:'Begins April 5',sports:['Track & Field']}
 };
-function setTeamsSeasonTab(n){teamsSeasonTab=Number(n)||1;renderTeams();}
+function setTeamsSeasonTab(n){
+  n=Number(n);
+  if(!seasonPlaceholders[n])return;
+  teamsSeasonTab=n;
+  renderTeams();
+}
+function winterPracticeMarkup(){
+  if(Date.now()>=Date.parse('2026-12-11T00:00:00-08:00'))return practiceMarkup({});
+  return `<div class="practice-card"><div class="practice-main">VAL tryout window: Dec. 7–10</div>
+    <div class="practice-detail"><a href="https://www.valleyal.org/schedules" target="_blank" rel="noopener">VAL season dates</a></div></div>`;
+}
 function seasonTabsMarkup(){
-  return `<div class="season-tabs" aria-label="Graham sports seasons">${[1,2,3,4,5].map(n=>`<button class="season-tab ${teamsSeasonTab===n?'active':''} ${n===1?'current':''}" onclick="setTeamsSeasonTab(${n})">Season ${n}</button>`).join('')}</div>`;
+  return `<div class="season-tabs" aria-label="Graham sports seasons">${[1,2,3,4,5].map(n=>`<button class="season-tab ${teamsSeasonTab===n?'active':''} ${n===3&&showWinterByDefault?'current':''}" onclick="setTeamsSeasonTab(${n})">Season ${n}</button>`).join('')}</div>`;
 }
 function futureSeasonMarkup(n){
   const s=seasonPlaceholders[n];
+  const historyLinks=[['Wrestling','731088/6th-7th-8th'],['8th Girls Volleyball','731089/8th-grade'],['7th Girls Volleyball','731090/7th-grade'],['6th Girls Volleyball','731091/6th-grade']];
   return `<div class="season-placeholder">
     <div class="season-number">${esc(s.label)}</div>
-    <h2>${esc(s.begins)}</h2>
+    <h2>${n===2?'Fall II':esc(s.begins)}</h2>
     <div class="dates">${esc(s.dates)}</div>
     <div class="sports-label">Sports</div>
     <div class="sports-list">${s.sports.map(esc).join(' · ')}</div>
-    <div class="coming-note">This is a placeholder for the upcoming season. Team schedules, scores, standings, practices, and calendar subscriptions will be added once they are ready. Season 1 remains unchanged.</div>
+    <div class="coming-note">${n===2?`<strong>VAL schedules and results</strong><ul>${historyLinks.map(([label,path])=>`<li><a href="https://www.valleyal.org/schedule/${path}" target="_blank" rel="noopener">${label}</a></li>`).join('')}</ul>`:'Schedules and results will be added when available.'}</div>
   </div>`;
 }
 
 function renderTeams(){
   const tabs=seasonTabsMarkup();
-  if(teamsSeasonTab!==1){
+  if(teamsSeasonTab!==1&&teamsSeasonTab!==3){
     $('#teams').innerHTML=`<div class="sub-header"><div class="sub-title">Teams</div></div><div style="height:16px"></div>${tabs}${futureSeasonMarkup(teamsSeasonTab)}`;
     return;
   }
-  $('#teams').innerHTML=`<div class="sub-header"><div class="sub-title">Teams</div></div><div style="height:16px"></div>${tabs}<div class="season-now">Season 1 · Current</div><div class="card settings">
+  const isWinter=teamsSeasonTab===3;
+  const options=isWinter?winterTeams:fallTeams;
+  const selectedInTab=options.some(([id])=>id===state.selected);
+  const dates=isWinter?seasonPlaceholders[3].dates:seasonPlaceholders[1].dates;
+  $('#teams').innerHTML=`<div class="sub-header"><div class="sub-title">Teams</div></div><div style="height:16px"></div>${tabs}
+    <div class="season-now">${isWinter?'Season 3 · Winter':'Season 1 · Fall'} · ${dates}</div>
+    ${isWinter?`<div class="footer-note" style="margin:0 0 14px">Regular-season schedules are posted. Playoffs are Feb. 1–4; matchups are not yet set.</div>`:''}
+    <div class="card settings">
     <div class="section-title" style="margin-bottom:8px">Choose a team</div>
-    <label>VAL division</label><select onchange="selectTeam(this.value)">${teamOptions.map(([id,label])=>`<option value="${id}" ${id===state.selected?'selected':''}>${esc(label)}</option>`).join('')}</select>
+    <label>VAL division</label><select aria-label="VAL division" onchange="selectTeam(this.value)">${selectedInTab?'':'<option value="" selected disabled>Choose a team</option>'}${options.map(([id,label])=>`<option value="${id}" ${id===state.selected?'selected':''}>${esc(label)}</option>`).join('')}</select>
     <label>School</label><input value="Graham Middle School" disabled>
-    <button class="calendar-team-btn" onclick="openCalendarMenu()">＋ Add Team Calendar</button>
+    ${selectedInTab?`<button class="calendar-team-btn" onclick="openCalendarMenu()">＋ Add Team Calendar</button>
     <button class="btn primary wide-btn" onclick="syncResults(true)">Refresh scores & standings</button>
     <button class="btn wide-btn" style="background:#fff;color:#111;border-color:#ccc" onclick="copyTeamLink()">Copy link to this team</button>
-    <div class="footer-note">Your selected team is saved on this device. The URL also includes <strong>?team=${esc(state.selected)}</strong>, so you can bookmark or share a direct link to this team.</div>
+    <div class="footer-note">Your selected team is saved on this device. The URL also includes <strong>?team=${esc(state.selected)}</strong>, so you can bookmark or share a direct link to this team.</div>`:'<div class="footer-note">Pick a team to open its schedule, standings and calendar.</div>'}
   </div>`;
 }
 function renderLoading(){
@@ -644,6 +676,10 @@ function openCalendarMenu(){
   const status=document.getElementById("calendarCopyStatus");
   const fallback=document.getElementById("calendarUrlFallback");
   if(title) title.textContent=`Add ${selectedLabel()} Calendar`;
+  const description=document.getElementById("calendarMenuDescription");
+  if(description) description.textContent=winterTeamIds.has(state.selected)
+    ?"Subscribe to this team’s published regular-season games."
+    :"Subscribe to this team’s games and practices.";
   if(apple) apple.href=appleCalendarUrl();
   if(help) help.classList.remove("open");
   if(status) status.textContent="";
@@ -678,7 +714,7 @@ async function copyGoogleCalendarUrl(){
 
 
 function teamCode(id){
-  return ({bb8:'BB8',bb7:'BB7',bb6:'BB6',softball:'SB',xc:'XC'})[id] || id.toUpperCase();
+  return ({bb8:'BB8',bb7:'BB7',bb6:'BB6',softball:'SB',xc:'XC',bv8:'BV8',bv7:'BV7',bv6:'BV6',gs78:'GS 7/8',gs67:'GS 6/7'})[id] || id.toUpperCase();
 }
 function sportIconMarkup(id,small=false){
   const sizeClass=small?' small':'';
@@ -691,6 +727,10 @@ function sportIconMarkup(id,small=false){
   };
   const icon=iconMap[id];
   if(icon) return `<div class="sport-icon sport-${id}${sizeClass}"><img class="sport-icon-img sport-${id}-img" src="${icon.src}" alt="${icon.alt}" loading="lazy" decoding="async"></div>`;
+  if(winterTeamIds.has(id)){
+    const symbol=id.startsWith('bv')?'🏐':'⚽';
+    return `<div class="sport-icon${sizeClass}" aria-hidden="true"><span style="text-align:center;font-size:21px;line-height:1">${symbol}<small style="display:block;font-size:9px;font-weight:900">${esc(teamCode(id))}</small></span></div>`;
+  }
   return `<div class="sport-icon${sizeClass}"><span>${esc(teamCode(id))}</span></div>`;
 }
 function setAppView(view){
@@ -731,7 +771,7 @@ async function fetchTeamResultsForFans(id){
     if(r.ok){
       const body=await r.json();
       const results=body.results||[];
-      const byKey=new Map(results.map(g=>[gameKey(g),g]));
+      const byKey=new Map(results.map(g=>[gameKey(g,payload.id),g]));
       const byOpponent=new Map();
       for(const rr of results){
         const opp=String(rr.opp||'').toLowerCase().replace(/\s+/g,' ').trim();
@@ -740,13 +780,13 @@ async function fetchTeamResultsForFans(id){
         byOpponent.get(opp).push(rr);
       }
       payload.games=payload.games.map(g=>{
-        let rr=byKey.get(gameKey(g));
-        if(!rr){
+        let rr=byKey.get(gameKey(g,payload.id));
+        if(!rr&&!winterTeamIds.has(payload.id)){
           const opp=String(g.opp||'').toLowerCase().replace(/\s+/g,' ').trim();
           const matches=byOpponent.get(opp)||[];
           if(matches.length===1) rr=matches[0];
         }
-        return rr ? {...g,date:rr.date||g.date,us:rr.us,them:rr.them,status:rr.status||((rr.us!=null&&rr.them!=null)?'final':'scheduled')} : g;
+        return rr ? {...g,date:winterTeamIds.has(payload.id)?g.date:(rr.date||g.date),us:rr.us,them:rr.them,result:rr.result||g.result,status:rr.status||((rr.us!=null&&rr.them!=null)?'final':'scheduled')} : g;
       });
       payload.standings=body.standings||[];
       payload.resultsSyncedAt=body.fetchedAt||null;
@@ -763,9 +803,9 @@ function fanResultOutcome(g){
 }
 function fanGameCard(teamId,p,g,mode){
   const code=teamCode(teamId);
-  const d=new Date(g.date);
-  const date=d.toLocaleDateString(undefined,{month:'short',day:'numeric'});
-  const time=d.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});
+  const d=new Date(g.date),timeZone=zoneFor(teamId);
+  const date=d.toLocaleDateString(undefined,{month:'short',day:'numeric',timeZone});
+  const time=fmtTime(g.date,timeZone);
   if(mode==='result'){
     const outcome=fanResultOutcome(g);
     const cls=outcome==='W'?'win':outcome==='L'?'loss':'tie';
@@ -791,6 +831,7 @@ function ordinalSuffix(n){
   return (v>=11&&v<=13)?'th':({1:'st',2:'nd',3:'rd'}[n%10]||'th');
 }
 function openTeamFromFans(id){
+  teamsSeasonTab=seasonForTeam(id);
   state.selected=id;
   localStorage.setItem('team',id);
   state.appView='team';
@@ -805,7 +846,7 @@ async function renderFansHome(){
   const el=document.getElementById('fansHome');
   if(!el) return;
   el.innerHTML=`<div class="fans-hero"><p>Scores, standings and what’s next across Graham athletics.</p></div><div class="empty">Loading Graham sports…</div>`;
-  const ids=['bb8','bb7','bb6','softball','xc'];
+  const ids=[...winterTeams,...fallTeams].map(([id])=>id);
   const payloads=(await Promise.all(ids.map(fetchTeamResultsForFans))).filter(Boolean);
   const now=Date.now();
 
@@ -870,14 +911,21 @@ function staticPayload(id){
     games:(src.games||[]).map(g=>({...g})), standings:[], resultsSyncedAt:null
   };
 }
-function gameKey(g){
-  const d=new Date(g.date); const day=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+function gameKey(g,id){
+  const d=new Date(g.date);
+  if(winterTeamIds.has(id)){
+    const day=/[zZ]|[+-]\d{2}:?\d{2}$/.test(g.date)
+      ? new Intl.DateTimeFormat('en-CA',{timeZone:pacific,year:'numeric',month:'2-digit',day:'2-digit'}).format(d)
+      : String(g.date).slice(0,10);
+    return `${day}|${String(g.opp||'').toLowerCase().replace(/\s+/g,' ').trim()}`;
+  }
+  const day=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
   return `${day}|${String(g.opp||'').toLowerCase().replace(/\s+/g,' ').trim()}`;
 }
 function mergeResults(body){
   if(!state.payload || body.id!==state.selected) return;
   const results=body.results||[];
-  const byKey=new Map(results.map(g=>[gameKey(g),g]));
+  const byKey=new Map(results.map(g=>[gameKey(g,body.id),g]));
   const byOpponent=new Map();
   for(const r of results){
     const opp=String(r.opp||'').toLowerCase().replace(/\s+/g,' ').trim();
@@ -886,13 +934,13 @@ function mergeResults(body){
     byOpponent.get(opp).push(r);
   }
   state.payload.games=state.payload.games.map(g=>{
-    let r=byKey.get(gameKey(g));
-    if(!r){
+    let r=byKey.get(gameKey(g,body.id));
+    if(!r&&!winterTeamIds.has(body.id)){
       const opp=String(g.opp||'').toLowerCase().replace(/\s+/g,' ').trim();
       const matches=byOpponent.get(opp)||[];
       if(matches.length===1) r=matches[0];
     }
-    return r ? {...g,date:r.date||g.date,us:r.us,them:r.them,result:r.result||g.result||null,status:r.status||((r.us!=null&&r.them!=null)||r.result?'final':'scheduled')} : g;
+    return r ? {...g,date:winterTeamIds.has(body.id)?g.date:(r.date||g.date),us:r.us,them:r.them,result:r.result||g.result||null,status:r.status||((r.us!=null&&r.them!=null)||r.result?'final':'scheduled')} : g;
   });
   state.payload.standings=body.standings||[];
   state.payload.resultsSyncedAt=body.fetchedAt||new Date().toISOString();
@@ -933,12 +981,12 @@ async function syncResults(force=false){
   }
   render();
 }
-function selectTeam(id){if(!validTeamIds.has(id))return;state.selected=id;localStorage.setItem('team',id);const url=new URL(location.href);url.searchParams.set('team',id);history.replaceState(null,'',url);loadTeam()}
+function selectTeam(id){if(!validTeamIds.has(id))return;teamsSeasonTab=seasonForTeam(id);state.scheduleFilter='all';state.selected=id;localStorage.setItem('team',id);const url=new URL(location.href);url.searchParams.set('team',id);history.replaceState(null,'',url);loadTeam()}
 function setFilter(id){state.scheduleFilter=id;renderSchedule()}
 function go(id){document.querySelectorAll('.screen').forEach(x=>x.classList.toggle('active',x.id===id));document.querySelectorAll('.navbtn').forEach(x=>x.classList.toggle('active',x.dataset.screen===id));window.scrollTo({top:0,behavior:'smooth'})}
 document.querySelectorAll('.navbtn').forEach(b=>b.addEventListener('click',()=>go(b.dataset.screen)));
 async function copyTeamLink(){const url=new URL(location.href);url.searchParams.set('team',state.selected);try{await navigator.clipboard.writeText(url.href);alert('Team link copied.')}catch(e){prompt('Copy this team link:',url.href)}}
-async function shareGame(){const g=sortedGames((state.payload?.games||[]).filter(isUpcomingGame))[0];if(!g)return;const text=`${state.payload.label}: ${fmtLong(g.date)} at ${fmtTime(g.date)} — ${g.home?'vs':'at'} ${g.opp}, ${g.venue}`;if(navigator.share){try{await navigator.share({title:'Graham Bears Game',text,url:location.href})}catch(e){}}else{try{await navigator.clipboard.writeText(text);alert('Game details copied.')}catch(e){}}}
+async function shareGame(){const g=sortedGames((state.payload?.games||[]).filter(isUpcomingGame))[0];if(!g)return;const timeZone=zoneFor(state.selected);const text=`${state.payload.label}: ${fmtLong(g.date,timeZone)} at ${fmtTime(g.date,timeZone)} — ${g.home?'vs':'at'} ${g.opp}, ${g.venue}`;if(navigator.share){try{await navigator.share({title:'Graham Bears Game',text,url:location.href})}catch(e){}}else{try{await navigator.clipboard.writeText(text);alert('Game details copied.')}catch(e){}}}
 if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{})}
 loadTeam();
 </script>
@@ -946,7 +994,7 @@ loadTeam();
 <div class="calendar-menu-backdrop" id="calendarMenuBackdrop" onclick="if(event.target===this)closeCalendarMenu()">
   <div class="calendar-menu" role="dialog" aria-modal="true" aria-labelledby="calendarMenuTitle">
     <h3 id="calendarMenuTitle">Add Team Calendar</h3>
-    <p>Subscribe to this team’s games and practices.</p>
+    <p id="calendarMenuDescription">Subscribe to this team’s games and practices.</p>
     <a id="appleCalendarLink" class="calendar-choice apple" href="#">Apple Calendar</a>
     <button class="calendar-choice google" type="button" onclick="showGoogleCalendarHelp()">Google Calendar</button>
     <div class="google-calendar-help" id="googleCalendarHelp">

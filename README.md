@@ -2,6 +2,15 @@
 
 This version is designed for **GitHub Pages**.
 
+## Winter 2026–27 release
+
+- Season 3 covers Dec. 7, 2026–Feb. 4, 2027. Teams and Graham Fans include 8th-, 7th-, and 6th-grade Boys Volleyball and both Girls Soccer divisions.
+- The app includes VAL’s published regular-season games, Pacific start times, venue directions, and Apple and Google calendar subscription options. Use the VAL division links for schedule changes and playoff brackets.
+- Season 1 retains its team pages. The Season 2 tab links to the official wrestling and girls volleyball schedules and results. Seasons 4 and 5 show their start dates and sports.
+- The existing GitHub Actions workflow updates scores and standings for Seasons 1 and 3. The schedule and calendar files are snapshots and require a file update if VAL reschedules a game.
+
+To update the existing GitHub Pages site, extract the ZIP and copy its contents into the repository root on the branch already used by Pages. Include `.github` and `.nojekyll`.
+
 ## What changed from the Netlify version
 
 - The sports schedules remain preloaded in `static-schedules.js`, so they load instantly.
