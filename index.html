@@ -727,9 +727,31 @@ function sportIconMarkup(id,small=false){
   };
   const icon=iconMap[id];
   if(icon) return `<div class="sport-icon sport-${id}${sizeClass}"><img class="sport-icon-img sport-${id}-img" src="${icon.src}" alt="${icon.alt}" loading="lazy" decoding="async"></div>`;
+  if(/^bv[678]$/.test(id)){
+    const grade=id.slice(-1);
+    return `<div class="sport-icon sport-${id}${sizeClass}" aria-hidden="true">
+      <svg class="sport-icon-img" viewBox="0 0 64 64" focusable="false">
+        <circle cx="32" cy="32" r="28" fill="#f9fafc" stroke="#09132d" stroke-width="2"/>
+        <path d="M32 32C22 28 16 20 15 10a28 28 0 0 1 33-1C38 16 33 24 32 32Z" fill="#e3e9f4"/>
+        <path d="M32 32c9-7 19-6 27 0a28 28 0 0 1-16 25c0-10-4-19-11-25Z" fill="#d3dfee"/>
+        <path d="M32 32C22 28 16 20 15 10m17 22c9-7 19-6 27 0M32 32c-2 11-8 20-17 22M25 28c-4 10-10 16-17 19m23-25c5-8 11-12 17-14M40 28c7 5 12 11 14 20" fill="none" stroke="#263958" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="32" cy="32" r="28" fill="none" stroke="#09132d" stroke-width="2"/>
+        <circle cx="32" cy="32" r="12" fill="#fff" stroke="#09132d" stroke-width="1.5"/>
+        <text x="32" y="38.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="900" fill="#09132d">${grade}</text>
+      </svg>
+    </div>`;
+  }
   if(winterTeamIds.has(id)){
-    const symbol=id.startsWith('bv')?'🏐':'⚽';
-    return `<div class="sport-icon${sizeClass}" aria-hidden="true"><span style="text-align:center;font-size:21px;line-height:1">${symbol}<small style="display:block;font-size:9px;font-weight:900">${esc(teamCode(id))}</small></span></div>`;
+    const grades=id==='gs67'?'6/7':'7/8';
+    return `<div class="sport-icon sport-${id}${sizeClass}" aria-hidden="true">
+      <svg class="sport-icon-img" viewBox="0 0 64 64" focusable="false">
+        <circle cx="32" cy="32" r="28" fill="#f9fafc" stroke="#09132d" stroke-width="2"/>
+        <path d="M32 5a27 27 0 0 1 14 4l-2 5-12 5-12-5-2-5a27 27 0 0 1 14-4ZM6 24l8-1 7 8-4 12-9 1a27 27 0 0 1-2-20Zm52 0a27 27 0 0 1-2 20l-9-1-4-12 7-8 8 1ZM20 53l5-5h14l5 5-2 5a27 27 0 0 1-20 0Z" fill="#09132d"/>
+        <path d="m20 14-6 9m30-9 6 9M17 43l8 5m22-5-8 5" fill="none" stroke="#263958" stroke-width="1.5"/>
+        <rect x="16" y="22" width="32" height="20" rx="9" fill="#fff" stroke="#09132d" stroke-width="1.5"/>
+        <text x="32" y="37" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="900" fill="#09132d">${grades}</text>
+      </svg>
+    </div>`;
   }
   return `<div class="sport-icon${sizeClass}"><span>${esc(teamCode(id))}</span></div>`;
 }

@@ -1,0 +1,197 @@
+{
+  "id": "bb8",
+  "label": "8th Boys Basketball",
+  "fetchedAt": "2026-10-06T07:35:00.843Z",
+  "sourceUrl": "https://valleyal.org/schedule/731081/8th-grade",
+  "results": [
+    {
+      "date": "2026-09-01T16:00:00",
+      "opp": "Cupertino Bears",
+      "us": 46,
+      "them": 51,
+      "result": null,
+      "status": "final"
+    },
+    {
+      "date": "2026-09-03T16:00:00",
+      "opp": "Hyde Lions",
+      "us": 58,
+      "them": 74,
+      "result": null,
+      "status": "final"
+    },
+    {
+      "date": "2026-09-09T16:00:00",
+      "opp": "Miller Mustangs",
+      "us": 53,
+      "them": 61,
+      "result": null,
+      "status": "final"
+    },
+    {
+      "date": "2026-09-10T16:00:00",
+      "opp": "Lawson Lightning",
+      "us": 50,
+      "them": 40,
+      "result": null,
+      "status": "final"
+    },
+    {
+      "date": "2026-09-14T16:00:00",
+      "opp": "Columbia Bulldogs",
+      "us": 47,
+      "them": 20,
+      "result": null,
+      "status": "final"
+    },
+    {
+      "date": "2026-09-17T16:00:00",
+      "opp": "Egan Vikings",
+      "us": 47,
+      "them": 61,
+      "result": null,
+      "status": "final"
+    },
+    {
+      "date": "2026-09-22T16:00:00",
+      "opp": "Kennedy Cougars",
+      "us": 48,
+      "them": 42,
+      "result": null,
+      "status": "final"
+    },
+    {
+      "date": "2026-09-24T16:00:00",
+      "opp": "Sunnyvale Spartans",
+      "us": 56,
+      "them": 35,
+      "result": null,
+      "status": "final"
+    },
+    {
+      "date": "2026-09-29T16:00:00",
+      "opp": "Blach Falcons",
+      "us": 34,
+      "them": 45,
+      "result": null,
+      "status": "final"
+    },
+    {
+      "date": "2026-10-01T16:00:00",
+      "opp": "Crittenden Panthers",
+      "us": 57,
+      "them": 27,
+      "result": null,
+      "status": "final"
+    },
+    {
+      "date": "2026-10-05T16:00:00",
+      "opp": "Blach Falcons",
+      "us": 33,
+      "them": 36,
+      "result": null,
+      "status": "final"
+    }
+  ],
+  "standings": [
+    {
+      "place": "1",
+      "team": "Egan Vikings",
+      "w": 9,
+      "l": 1,
+      "t": 0,
+      "pct": "0.900",
+      "streak": "Won 3"
+    },
+    {
+      "place": "2",
+      "team": "Miller Mustangs",
+      "w": 9,
+      "l": 1,
+      "t": 0,
+      "pct": "0.900",
+      "streak": "Won 9"
+    },
+    {
+      "place": "3",
+      "team": "Blach Falcons",
+      "w": 8,
+      "l": 2,
+      "t": 0,
+      "pct": "0.800",
+      "streak": "Lost 1"
+    },
+    {
+      "place": "4",
+      "team": "Hyde Lions",
+      "w": 8,
+      "l": 2,
+      "t": 0,
+      "pct": "0.800",
+      "streak": "Lost 1"
+    },
+    {
+      "place": "5",
+      "team": "Cupertino Bears",
+      "w": 6,
+      "l": 4,
+      "t": 0,
+      "pct": "0.600",
+      "streak": "Won 3"
+    },
+    {
+      "place": "6",
+      "team": "Graham Bears",
+      "w": 5,
+      "l": 5,
+      "t": 0,
+      "pct": "0.500",
+      "streak": "Won 1"
+    },
+    {
+      "place": "7",
+      "team": "Kennedy Cougars",
+      "w": 4,
+      "l": 6,
+      "t": 0,
+      "pct": "0.400",
+      "streak": "Lost 5"
+    },
+    {
+      "place": "8",
+      "team": "Sunnyvale Spartans",
+      "w": 3,
+      "l": 7,
+      "t": 0,
+      "pct": "0.300",
+      "streak": "Won 1"
+    },
+    {
+      "place": "9",
+      "team": "Crittenden Panthers",
+      "w": 2,
+      "l": 8,
+      "t": 0,
+      "pct": "0.200",
+      "streak": "Lost 1"
+    },
+    {
+      "place": "10",
+      "team": "Lawson Lightning",
+      "w": 1,
+      "l": 9,
+      "t": 0,
+      "pct": "0.100",
+      "streak": "Lost 8"
+    },
+    {
+      "place": "11",
+      "team": "Columbia Bulldogs",
+      "w": 0,
+      "l": 10,
+      "t": 0,
+      "pct": "0.000",
+      "streak": "Lost 10"
+    }
+  ]
+}

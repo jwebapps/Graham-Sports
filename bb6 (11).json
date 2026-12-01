@@ -1,0 +1,171 @@
+{
+  "id": "bb6",
+  "label": "6th Boys Basketball",
+  "fetchedAt": "2026-10-07T14:33:24.229Z",
+  "sourceUrl": "https://valleyal.org/schedule/731083/6th-grade",
+  "results": [
+    {
+      "date": "2026-09-01T16:00:00",
+      "opp": "Cupertino Bears",
+      "us": 23,
+      "them": 49,
+      "result": null,
+      "status": "final"
+    },
+    {
+      "date": "2026-09-03T17:00:00",
+      "opp": "Hyde Lions",
+      "us": 63,
+      "them": 44,
+      "result": null,
+      "status": "final"
+    },
+    {
+      "date": "2026-09-09T16:00:00",
+      "opp": "Miller Mustangs",
+      "us": 33,
+      "them": 37,
+      "result": null,
+      "status": "final"
+    },
+    {
+      "date": "2026-09-10T17:00:00",
+      "opp": "Lawson Lightning",
+      "us": 57,
+      "them": 20,
+      "result": null,
+      "status": "final"
+    },
+    {
+      "date": "2026-09-14T16:00:00",
+      "opp": "Columbia Bulldogs",
+      "us": 51,
+      "them": 44,
+      "result": null,
+      "status": "final"
+    },
+    {
+      "date": "2026-09-22T17:00:00",
+      "opp": "Kennedy Cougars",
+      "us": 66,
+      "them": 28,
+      "result": null,
+      "status": "final"
+    },
+    {
+      "date": "2026-09-24T16:00:00",
+      "opp": "Sunnyvale Spartans",
+      "us": 48,
+      "them": 64,
+      "result": null,
+      "status": "final"
+    },
+    {
+      "date": "2026-10-01T17:00:00",
+      "opp": "Crittenden Panthers",
+      "us": 48,
+      "them": 28,
+      "result": null,
+      "status": "final"
+    },
+    {
+      "date": "2026-10-05T16:00:00",
+      "opp": "Hyde Lions",
+      "us": 51,
+      "them": 43,
+      "result": null,
+      "status": "final"
+    },
+    {
+      "date": "2026-10-06T16:00:00",
+      "opp": "Sunnyvale Spartans",
+      "us": 22,
+      "them": 55,
+      "result": null,
+      "status": "final"
+    }
+  ],
+  "standings": [
+    {
+      "place": "1",
+      "team": "Sunnyvale Spartans",
+      "w": 8,
+      "l": 0,
+      "t": 0,
+      "pct": "1.000",
+      "streak": "Won 8"
+    },
+    {
+      "place": "2",
+      "team": "Cupertino Bears",
+      "w": 7,
+      "l": 1,
+      "t": 0,
+      "pct": "0.875",
+      "streak": "Won 6"
+    },
+    {
+      "place": "3",
+      "team": "Miller Mustangs",
+      "w": 6,
+      "l": 2,
+      "t": 0,
+      "pct": "0.750",
+      "streak": "Won 4"
+    },
+    {
+      "place": "4",
+      "team": "Graham Bears",
+      "w": 5,
+      "l": 3,
+      "t": 0,
+      "pct": "0.625",
+      "streak": "Won 1"
+    },
+    {
+      "place": "5",
+      "team": "Hyde Lions",
+      "w": 4,
+      "l": 4,
+      "t": 0,
+      "pct": "0.500",
+      "streak": "Lost 1"
+    },
+    {
+      "place": "6",
+      "team": "Columbia Bulldogs",
+      "w": 3,
+      "l": 5,
+      "t": 0,
+      "pct": "0.375",
+      "streak": "Lost 1"
+    },
+    {
+      "place": "7",
+      "team": "Kennedy Cougars",
+      "w": 2,
+      "l": 6,
+      "t": 0,
+      "pct": "0.250",
+      "streak": "Lost 4"
+    },
+    {
+      "place": "8",
+      "team": "Crittenden Panthers",
+      "w": 1,
+      "l": 7,
+      "t": 0,
+      "pct": "0.125",
+      "streak": "Lost 2"
+    },
+    {
+      "place": "9",
+      "team": "Lawson Lightning",
+      "w": 0,
+      "l": 8,
+      "t": 0,
+      "pct": "0.000",
+      "streak": "Lost 8"
+    }
+  ]
+}

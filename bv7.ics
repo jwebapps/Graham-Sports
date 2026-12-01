@@ -1,0 +1,136 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Graham Bears Athletics//Team Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Graham Bears - 7th Boys Volleyball
+X-WR-TIMEZONE:America/Los_Angeles
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+X-LIC-LOCATION:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-27-bv7-hyde-lions@grahambears
+DTSTAMP:20261123T000000Z
+DTSTART;TZID=America/Los_Angeles:20261215T160000
+SUMMARY:Graham Bears @ Hyde Lions
+LOCATION:19325 Bollinger Road\, Cupertino\, CA 95014
+DESCRIPTION:Game · Hyde Gym\nLeague schedule: https://valleyal.org/schedul
+ e/731405/7th-grade
+URL:https://maps.google.com/maps?li=rwp&q=19325%20Bollinger%20Road%2CCupert
+ ino%2CCA%2095014
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-27-bv7-cupertino-bears@grahambears
+DTSTAMP:20261123T000000Z
+DTSTART;TZID=America/Los_Angeles:20261216T170000
+SUMMARY:Graham Bears @ Cupertino Bears
+LOCATION:1650 S Bernardo\, Sunnyvale\, CA 94087
+DESCRIPTION:Game · CMS Event Cent.\nLeague schedule: https://valleyal.org/
+ schedule/731405/7th-grade
+URL:https://maps.google.com/maps?li=rwp&q=1650%20Bernardo%20Dr.%2CSunnyvale
+ %2CCA%2094087
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-27-bv7-lawson-lightning@grahambears
+DTSTAMP:20261123T000000Z
+DTSTART;TZID=America/Los_Angeles:20270105T160000
+SUMMARY:Graham Bears @ Lawson Lightning
+LOCATION:10401 Vista Drive\, Cupertino\, CA 95014
+DESCRIPTION:Game · Lawson Gym\nLeague schedule: https://valleyal.org/sched
+ ule/731405/7th-grade
+URL:https://maps.google.com/maps?li=rwp&q=10401%20Vista%20Drive%2CCupertino
+ %2CCA%2095014
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-27-bv7-miller-mustangs@grahambears
+DTSTAMP:20261123T000000Z
+DTSTART;TZID=America/Los_Angeles:20270107T160000
+SUMMARY:Graham Bears vs Miller Mustangs
+LOCATION:1175 Castro Street\, Mountain View\, CA 94040
+DESCRIPTION:Game · Graham Gym\nLeague schedule: https://valleyal.org/sched
+ ule/731405/7th-grade
+URL:https://maps.google.com/maps?li=rwp&q=1175%20Castro%20Street%2CMountain
+ %20View%2CCA%2094040
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-27-bv7-columbia-bulldogs@grahambears
+DTSTAMP:20261123T000000Z
+DTSTART;TZID=America/Los_Angeles:20270112T160000
+SUMMARY:Graham Bears @ Columbia Bulldogs
+LOCATION:739 Morse Avenue\, Sunnyvale\, CA 94085
+DESCRIPTION:Game · Columbia Gym\nLeague schedule: https://valleyal.org/sch
+ edule/731405/7th-grade
+URL:https://maps.google.com/maps?li=rwp&q=739%20Morse%20Avenue%2CSunnyvale%
+ 2CCA%2094085
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-27-bv7-egan-vikings@grahambears
+DTSTAMP:20261123T000000Z
+DTSTART;TZID=America/Los_Angeles:20270114T160000
+SUMMARY:Graham Bears vs Egan Vikings
+LOCATION:1175 Castro Street\, Mountain View\, CA 94040
+DESCRIPTION:Game · Graham Gym\nLeague schedule: https://valleyal.org/sched
+ ule/731405/7th-grade
+URL:https://maps.google.com/maps?li=rwp&q=1175%20Castro%20Street%2CMountain
+ %20View%2CCA%2094040
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-27-bv7-sunnyvale-spartans@grahambears
+DTSTAMP:20261123T000000Z
+DTSTART;TZID=America/Los_Angeles:20270120T160000
+SUMMARY:Graham Bears vs Sunnyvale Spartans
+LOCATION:1175 Castro Street\, Mountain View\, CA 94040
+DESCRIPTION:Game · Graham Gym\nLeague schedule: https://valleyal.org/sched
+ ule/731405/7th-grade
+URL:https://maps.google.com/maps?li=rwp&q=1175%20Castro%20Street%2CMountain
+ %20View%2CCA%2094040
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-27-bv7-kennedy-cougars@grahambears
+DTSTAMP:20261123T000000Z
+DTSTART;TZID=America/Los_Angeles:20270121T160000
+SUMMARY:Graham Bears vs Kennedy Cougars
+LOCATION:1175 Castro Street\, Mountain View\, CA 94040
+DESCRIPTION:Game · Graham Gym\nLeague schedule: https://valleyal.org/sched
+ ule/731405/7th-grade
+URL:https://maps.google.com/maps?li=rwp&q=1175%20Castro%20Street%2CMountain
+ %20View%2CCA%2094040
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-27-bv7-blach-falcons@grahambears
+DTSTAMP:20261123T000000Z
+DTSTART;TZID=America/Los_Angeles:20270126T160000
+SUMMARY:Graham Bears @ Blach Falcons
+LOCATION:1120 Covington Road\, Los Altos\, CA 94024
+DESCRIPTION:Game · Blach Gym\nLeague schedule: https://valleyal.org/schedu
+ le/731405/7th-grade
+URL:https://maps.google.com/maps?li=rwp&q=1120%20Covington%20Road%2CLos%20A
+ ltos%2CCA%2094024
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-27-bv7-crittenden-panthers@grahambears
+DTSTAMP:20261123T000000Z
+DTSTART;TZID=America/Los_Angeles:20270128T160000
+SUMMARY:Graham Bears vs Crittenden Panthers
+LOCATION:1175 Castro Street\, Mountain View\, CA 94040
+DESCRIPTION:Game · Graham Gym\nLeague schedule: https://valleyal.org/sched
+ ule/731405/7th-grade
+URL:https://maps.google.com/maps?li=rwp&q=1175%20Castro%20Street%2CMountain
+ %20View%2CCA%2094040
+END:VEVENT
+END:VCALENDAR

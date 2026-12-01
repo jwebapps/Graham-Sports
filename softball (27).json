@@ -1,0 +1,189 @@
+{
+  "id": "softball",
+  "label": "Girls Softball",
+  "fetchedAt": "2026-10-02T08:37:18.549Z",
+  "sourceUrl": "https://valleyal.org/schedule/722499/6th7th8th-grade",
+  "results": [
+    {
+      "date": "2026-09-01T16:00:00",
+      "opp": "Cupertino Bears",
+      "us": 0,
+      "them": 22,
+      "result": null,
+      "status": "final"
+    },
+    {
+      "date": "2026-09-03T16:00:00",
+      "opp": "Hyde Lions",
+      "us": null,
+      "them": null,
+      "result": "W",
+      "status": "final"
+    },
+    {
+      "date": "2026-09-10T16:00:00",
+      "opp": "Redwood Griffins",
+      "us": 2,
+      "them": 26,
+      "result": null,
+      "status": "final"
+    },
+    {
+      "date": "2026-09-14T16:00:00",
+      "opp": "Columbia Bulldogs",
+      "us": 7,
+      "them": 22,
+      "result": null,
+      "status": "final"
+    },
+    {
+      "date": "2026-09-17T16:00:00",
+      "opp": "Egan Vikings",
+      "us": 18,
+      "them": 6,
+      "result": null,
+      "status": "final"
+    },
+    {
+      "date": "2026-09-21T16:00:00",
+      "opp": "Miller Mustangs",
+      "us": 1,
+      "them": 9,
+      "result": null,
+      "status": "final"
+    },
+    {
+      "date": "2026-09-22T16:00:00",
+      "opp": "Kennedy Cougars",
+      "us": 0,
+      "them": 15,
+      "result": null,
+      "status": "final"
+    },
+    {
+      "date": "2026-09-24T16:00:00",
+      "opp": "Sunnyvale Spartans",
+      "us": 5,
+      "them": 17,
+      "result": null,
+      "status": "final"
+    },
+    {
+      "date": "2026-09-29T16:00:00",
+      "opp": "Blach Falcons",
+      "us": 8,
+      "them": 7,
+      "result": null,
+      "status": "final"
+    },
+    {
+      "date": "2026-10-01T16:00:00",
+      "opp": "Crittenden Panthers",
+      "us": 3,
+      "them": 14,
+      "result": null,
+      "status": "final"
+    }
+  ],
+  "standings": [
+    {
+      "place": "1",
+      "team": "Redwood Griffins",
+      "w": 9,
+      "l": 0,
+      "t": 1,
+      "pct": "0.950",
+      "streak": "Tied 1"
+    },
+    {
+      "place": "2",
+      "team": "Crittenden Panthers",
+      "w": 9,
+      "l": 1,
+      "t": 0,
+      "pct": "0.900",
+      "streak": "Won 2"
+    },
+    {
+      "place": "3",
+      "team": "Cupertino Bears",
+      "w": 7,
+      "l": 2,
+      "t": 1,
+      "pct": "0.750",
+      "streak": "Won 1"
+    },
+    {
+      "place": "4",
+      "team": "Miller Mustangs",
+      "w": 7,
+      "l": 3,
+      "t": 0,
+      "pct": "0.700",
+      "streak": "Won 1"
+    },
+    {
+      "place": "5",
+      "team": "Sunnyvale Spartans",
+      "w": 5,
+      "l": 4,
+      "t": 1,
+      "pct": "0.550",
+      "streak": "Won 3"
+    },
+    {
+      "place": "6",
+      "team": "Kennedy Cougars",
+      "w": 5,
+      "l": 4,
+      "t": 1,
+      "pct": "0.550",
+      "streak": "Lost 1"
+    },
+    {
+      "place": "7",
+      "team": "Columbia Bulldogs",
+      "w": 5,
+      "l": 5,
+      "t": 0,
+      "pct": "0.500",
+      "streak": "Lost 4"
+    },
+    {
+      "place": "8",
+      "team": "Graham Bears",
+      "w": 3,
+      "l": 7,
+      "t": 0,
+      "pct": "0.300",
+      "streak": "Lost 1"
+    },
+    {
+      "place": "9",
+      "team": "Blach Falcons",
+      "w": 2,
+      "l": 8,
+      "t": 0,
+      "pct": "0.200",
+      "streak": "Won 1"
+    },
+    {
+      "place": "10",
+      "team": "Egan Vikings",
+      "w": 1,
+      "l": 9,
+      "t": 0,
+      "pct": "0.100",
+      "streak": "Lost 3"
+    },
+    {
+      "place": "11",
+      "team": "Hyde Lions",
+      "w": 0,
+      "l": 10,
+      "t": 0,
+      "pct": "0.000",
+      "streak": "Lost 10"
+    }
+  ]
+}
