@@ -1,21 +1,21 @@
 {
   "id": "gs78",
   "label": "7th/8th Girls Soccer",
-  "fetchedAt": "2026-08-21T05:07:01.942Z",
+  "fetchedAt": "2026-12-15T05:07:03.511Z",
   "sourceUrl": "https://valleyal.org/schedule/731407/7th8th-grade",
   "results": [],
   "standings": [
     {
-      "place": "",
-      "team": "Blach Falcons",
-      "w": 0,
+      "place": "1",
+      "team": "Sunnyvale Spartans",
+      "w": 1,
       "l": 0,
       "t": 0,
-      "pct": "--",
-      "streak": "--"
+      "pct": "1.000",
+      "streak": "Won 1"
     },
     {
-      "place": "",
+      "place": "2",
       "team": "Columbia Bulldogs",
       "w": 0,
       "l": 0,
@@ -24,7 +24,7 @@
       "streak": "--"
     },
     {
-      "place": "",
+      "place": "3",
       "team": "Crittenden Panthers",
       "w": 0,
       "l": 0,
@@ -33,25 +33,7 @@
       "streak": "--"
     },
     {
-      "place": "",
-      "team": "Cupertino Bears",
-      "w": 0,
-      "l": 0,
-      "t": 0,
-      "pct": "--",
-      "streak": "--"
-    },
-    {
-      "place": "",
-      "team": "Egan Vikings",
-      "w": 0,
-      "l": 0,
-      "t": 0,
-      "pct": "--",
-      "streak": "--"
-    },
-    {
-      "place": "",
+      "place": "4",
       "team": "Graham Bears",
       "w": 0,
       "l": 0,
@@ -60,7 +42,7 @@
       "streak": "--"
     },
     {
-      "place": "",
+      "place": "5",
       "team": "Hyde Lions",
       "w": 0,
       "l": 0,
@@ -69,25 +51,25 @@
       "streak": "--"
     },
     {
-      "place": "",
-      "team": "Kennedy Cougars",
-      "w": 0,
-      "l": 0,
-      "t": 0,
-      "pct": "--",
-      "streak": "--"
-    },
-    {
-      "place": "",
+      "place": "6",
       "team": "Lawson Lightning",
       "w": 0,
+      "l": 1,
+      "t": 0,
+      "pct": "0.000",
+      "streak": "Lost 1"
+    },
+    {
+      "place": "7",
+      "team": "Egan Vikings",
+      "w": 0,
       "l": 0,
       "t": 0,
       "pct": "--",
       "streak": "--"
     },
     {
-      "place": "",
+      "place": "8",
       "team": "Miller Mustangs",
       "w": 0,
       "l": 0,
@@ -96,8 +78,26 @@
       "streak": "--"
     },
     {
-      "place": "",
-      "team": "Sunnyvale Spartans",
+      "place": "9",
+      "team": "Cupertino Bears",
+      "w": 0,
+      "l": 0,
+      "t": 0,
+      "pct": "--",
+      "streak": "--"
+    },
+    {
+      "place": "10",
+      "team": "Blach Falcons",
+      "w": 0,
+      "l": 0,
+      "t": 0,
+      "pct": "--",
+      "streak": "--"
+    },
+    {
+      "place": "11",
+      "team": "Kennedy Cougars",
       "w": 0,
       "l": 0,
       "t": 0,
