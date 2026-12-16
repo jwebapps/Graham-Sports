@@ -1,13 +1,13 @@
 {
   "id": "gs67",
   "label": "6th/7th Girls Soccer",
-  "fetchedAt": "2026-12-15T05:07:03.749Z",
+  "fetchedAt": "2026-12-16T12:24:13.911Z",
   "sourceUrl": "https://valleyal.org/schedule/731408/6th7th-grade",
   "results": [],
   "standings": [
     {
       "place": "1",
-      "team": "Sunnyvale Spartans",
+      "team": "Blach Falcons",
       "w": 1,
       "l": 0,
       "t": 0,
@@ -16,21 +16,21 @@
     },
     {
       "place": "2",
-      "team": "Blach Falcons",
-      "w": 0,
+      "team": "Sunnyvale Spartans",
+      "w": 1,
       "l": 0,
       "t": 0,
-      "pct": "--",
-      "streak": "--"
+      "pct": "1.000",
+      "streak": "Won 1"
     },
     {
       "place": "3",
       "team": "Kennedy Cougars",
       "w": 0,
-      "l": 0,
+      "l": 1,
       "t": 0,
-      "pct": "--",
-      "streak": "--"
+      "pct": "0.000",
+      "streak": "Lost 1"
     },
     {
       "place": "4",

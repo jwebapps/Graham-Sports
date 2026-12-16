@@ -1,13 +1,22 @@
 {
   "id": "gs78",
   "label": "7th/8th Girls Soccer",
-  "fetchedAt": "2026-12-15T05:07:03.511Z",
+  "fetchedAt": "2026-12-16T12:24:13.684Z",
   "sourceUrl": "https://valleyal.org/schedule/731407/7th8th-grade",
-  "results": [],
+  "results": [
+    {
+      "date": "2026-12-15T16:00:00-08:00",
+      "opp": "Hyde Lions",
+      "us": 6,
+      "them": 0,
+      "result": null,
+      "status": "final"
+    }
+  ],
   "standings": [
     {
       "place": "1",
-      "team": "Sunnyvale Spartans",
+      "team": "Graham Bears",
       "w": 1,
       "l": 0,
       "t": 0,
@@ -16,6 +25,42 @@
     },
     {
       "place": "2",
+      "team": "Sunnyvale Spartans",
+      "w": 1,
+      "l": 0,
+      "t": 0,
+      "pct": "1.000",
+      "streak": "Won 1"
+    },
+    {
+      "place": "3",
+      "team": "Egan Vikings",
+      "w": 1,
+      "l": 0,
+      "t": 0,
+      "pct": "1.000",
+      "streak": "Won 1"
+    },
+    {
+      "place": "4",
+      "team": "Blach Falcons",
+      "w": 0,
+      "l": 0,
+      "t": 1,
+      "pct": "0.500",
+      "streak": "Tied 1"
+    },
+    {
+      "place": "5",
+      "team": "Kennedy Cougars",
+      "w": 0,
+      "l": 0,
+      "t": 1,
+      "pct": "0.500",
+      "streak": "Tied 1"
+    },
+    {
+      "place": "6",
       "team": "Columbia Bulldogs",
       "w": 0,
       "l": 0,
@@ -24,7 +69,7 @@
       "streak": "--"
     },
     {
-      "place": "3",
+      "place": "7",
       "team": "Crittenden Panthers",
       "w": 0,
       "l": 0,
@@ -33,25 +78,16 @@
       "streak": "--"
     },
     {
-      "place": "4",
-      "team": "Graham Bears",
-      "w": 0,
-      "l": 0,
-      "t": 0,
-      "pct": "--",
-      "streak": "--"
-    },
-    {
-      "place": "5",
+      "place": "8",
       "team": "Hyde Lions",
       "w": 0,
-      "l": 0,
+      "l": 1,
       "t": 0,
-      "pct": "--",
-      "streak": "--"
+      "pct": "0.000",
+      "streak": "Lost 1"
     },
     {
-      "place": "6",
+      "place": "9",
       "team": "Lawson Lightning",
       "w": 0,
       "l": 1,
@@ -60,44 +96,17 @@
       "streak": "Lost 1"
     },
     {
-      "place": "7",
-      "team": "Egan Vikings",
-      "w": 0,
-      "l": 0,
-      "t": 0,
-      "pct": "--",
-      "streak": "--"
-    },
-    {
-      "place": "8",
+      "place": "10",
       "team": "Miller Mustangs",
       "w": 0,
-      "l": 0,
+      "l": 1,
       "t": 0,
-      "pct": "--",
-      "streak": "--"
-    },
-    {
-      "place": "9",
-      "team": "Cupertino Bears",
-      "w": 0,
-      "l": 0,
-      "t": 0,
-      "pct": "--",
-      "streak": "--"
-    },
-    {
-      "place": "10",
-      "team": "Blach Falcons",
-      "w": 0,
-      "l": 0,
-      "t": 0,
-      "pct": "--",
-      "streak": "--"
+      "pct": "0.000",
+      "streak": "Lost 1"
     },
     {
       "place": "11",
-      "team": "Kennedy Cougars",
+      "team": "Cupertino Bears",
       "w": 0,
       "l": 0,
       "t": 0,

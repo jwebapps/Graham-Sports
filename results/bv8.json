@@ -1,13 +1,22 @@
 {
   "id": "bv8",
   "label": "8th Boys Volleyball",
-  "fetchedAt": "2026-12-15T05:07:02.804Z",
+  "fetchedAt": "2026-12-16T12:24:13.055Z",
   "sourceUrl": "https://valleyal.org/schedule/731404/8th-grade",
-  "results": [],
+  "results": [
+    {
+      "date": "2026-12-15T16:00:00-08:00",
+      "opp": "Hyde Lions",
+      "us": 3,
+      "them": 1,
+      "result": null,
+      "status": "final"
+    }
+  ],
   "standings": [
     {
       "place": "1",
-      "team": "Lawson Lightning",
+      "team": "Graham Bears",
       "w": 1,
       "l": 0,
       "t": 0,
@@ -16,42 +25,24 @@
     },
     {
       "place": "2",
-      "team": "Graham Bears",
-      "w": 0,
+      "team": "Miller Mustangs",
+      "w": 1,
       "l": 0,
       "t": 0,
-      "pct": "--",
-      "streak": "--"
+      "pct": "1.000",
+      "streak": "Won 1"
     },
     {
       "place": "3",
-      "team": "Hyde Lions",
-      "w": 0,
+      "team": "Lawson Lightning",
+      "w": 1,
       "l": 0,
       "t": 0,
-      "pct": "--",
-      "streak": "--"
+      "pct": "1.000",
+      "streak": "Won 1"
     },
     {
       "place": "4",
-      "team": "Egan Vikings",
-      "w": 0,
-      "l": 0,
-      "t": 0,
-      "pct": "--",
-      "streak": "--"
-    },
-    {
-      "place": "5",
-      "team": "Miller Mustangs",
-      "w": 0,
-      "l": 0,
-      "t": 0,
-      "pct": "--",
-      "streak": "--"
-    },
-    {
-      "place": "6",
       "team": "Blach Falcons",
       "w": 0,
       "l": 0,
@@ -60,7 +51,7 @@
       "streak": "--"
     },
     {
-      "place": "7",
+      "place": "5",
       "team": "Kennedy Cougars",
       "w": 0,
       "l": 0,
@@ -69,7 +60,7 @@
       "streak": "--"
     },
     {
-      "place": "8",
+      "place": "6",
       "team": "Cupertino Bears",
       "w": 0,
       "l": 0,
@@ -78,7 +69,7 @@
       "streak": "--"
     },
     {
-      "place": "9",
+      "place": "7",
       "team": "Columbia Bulldogs",
       "w": 0,
       "l": 0,
@@ -87,13 +78,31 @@
       "streak": "--"
     },
     {
-      "place": "10",
+      "place": "8",
       "team": "Crittenden Panthers",
       "w": 0,
       "l": 0,
       "t": 0,
       "pct": "--",
       "streak": "--"
+    },
+    {
+      "place": "9",
+      "team": "Hyde Lions",
+      "w": 0,
+      "l": 1,
+      "t": 0,
+      "pct": "0.000",
+      "streak": "Lost 1"
+    },
+    {
+      "place": "10",
+      "team": "Egan Vikings",
+      "w": 0,
+      "l": 1,
+      "t": 0,
+      "pct": "0.000",
+      "streak": "Lost 1"
     },
     {
       "place": "11",
