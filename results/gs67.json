@@ -1,7 +1,7 @@
 {
   "id": "gs67",
   "label": "6th/7th Girls Soccer",
-  "fetchedAt": "2026-12-16T12:24:13.911Z",
+  "fetchedAt": "2026-12-16T21:44:06.972Z",
   "sourceUrl": "https://valleyal.org/schedule/731408/6th7th-grade",
   "results": [],
   "standings": [
@@ -16,7 +16,7 @@
     },
     {
       "place": "2",
-      "team": "Sunnyvale Spartans",
+      "team": "Columbia Bulldogs",
       "w": 1,
       "l": 0,
       "t": 0,
@@ -25,6 +25,24 @@
     },
     {
       "place": "3",
+      "team": "Sunnyvale Spartans",
+      "w": 1,
+      "l": 0,
+      "t": 0,
+      "pct": "1.000",
+      "streak": "Won 1"
+    },
+    {
+      "place": "4",
+      "team": "Egan Vikings",
+      "w": 1,
+      "l": 0,
+      "t": 0,
+      "pct": "1.000",
+      "streak": "Won 1"
+    },
+    {
+      "place": "5",
       "team": "Kennedy Cougars",
       "w": 0,
       "l": 1,
@@ -33,16 +51,7 @@
       "streak": "Lost 1"
     },
     {
-      "place": "4",
-      "team": "Columbia Bulldogs",
-      "w": 0,
-      "l": 0,
-      "t": 0,
-      "pct": "--",
-      "streak": "--"
-    },
-    {
-      "place": "5",
+      "place": "6",
       "team": "Crittenden Panthers",
       "w": 0,
       "l": 0,
@@ -51,7 +60,7 @@
       "streak": "--"
     },
     {
-      "place": "6",
+      "place": "7",
       "team": "Graham Bears",
       "w": 0,
       "l": 0,
@@ -60,7 +69,7 @@
       "streak": "--"
     },
     {
-      "place": "7",
+      "place": "8",
       "team": "Hyde Lions",
       "w": 0,
       "l": 0,
@@ -69,31 +78,22 @@
       "streak": "--"
     },
     {
-      "place": "8",
+      "place": "9",
       "team": "Lawson Lightning",
       "w": 0,
-      "l": 1,
+      "l": 2,
       "t": 0,
       "pct": "0.000",
-      "streak": "Lost 1"
-    },
-    {
-      "place": "9",
-      "team": "Egan Vikings",
-      "w": 0,
-      "l": 0,
-      "t": 0,
-      "pct": "--",
-      "streak": "--"
+      "streak": "Lost 2"
     },
     {
       "place": "10",
       "team": "Miller Mustangs",
       "w": 0,
-      "l": 0,
+      "l": 1,
       "t": 0,
-      "pct": "--",
-      "streak": "--"
+      "pct": "0.000",
+      "streak": "Lost 1"
     },
     {
       "place": "11",

@@ -1,12 +1,30 @@
 {
   "id": "bv7",
   "label": "7th Boys Volleyball",
-  "fetchedAt": "2026-12-16T12:24:13.267Z",
+  "fetchedAt": "2026-12-16T21:44:06.194Z",
   "sourceUrl": "https://valleyal.org/schedule/731405/7th-grade",
-  "results": [],
+  "results": [
+    {
+      "date": "2026-12-15T16:00:00-08:00",
+      "opp": "Hyde Lions",
+      "us": 2,
+      "them": 3,
+      "result": null,
+      "status": "final"
+    }
+  ],
   "standings": [
     {
       "place": "1",
+      "team": "Lawson Lightning",
+      "w": 2,
+      "l": 0,
+      "t": 0,
+      "pct": "1.000",
+      "streak": "Won 2"
+    },
+    {
+      "place": "2",
       "team": "Kennedy Cougars",
       "w": 1,
       "l": 0,
@@ -15,8 +33,8 @@
       "streak": "Won 1"
     },
     {
-      "place": "2",
-      "team": "Lawson Lightning",
+      "place": "3",
+      "team": "Miller Mustangs",
       "w": 1,
       "l": 0,
       "t": 0,
@@ -24,16 +42,16 @@
       "streak": "Won 1"
     },
     {
-      "place": "3",
-      "team": "Columbia Bulldogs",
-      "w": 0,
+      "place": "4",
+      "team": "Hyde Lions",
+      "w": 1,
       "l": 0,
       "t": 0,
-      "pct": "--",
-      "streak": "--"
+      "pct": "1.000",
+      "streak": "Won 1"
     },
     {
-      "place": "4",
+      "place": "5",
       "team": "Crittenden Panthers",
       "w": 0,
       "l": 0,
@@ -42,43 +60,7 @@
       "streak": "--"
     },
     {
-      "place": "5",
-      "team": "Egan Vikings",
-      "w": 0,
-      "l": 0,
-      "t": 0,
-      "pct": "--",
-      "streak": "--"
-    },
-    {
       "place": "6",
-      "team": "Miller Mustangs",
-      "w": 0,
-      "l": 0,
-      "t": 0,
-      "pct": "--",
-      "streak": "--"
-    },
-    {
-      "place": "7",
-      "team": "Graham Bears",
-      "w": 0,
-      "l": 0,
-      "t": 0,
-      "pct": "--",
-      "streak": "--"
-    },
-    {
-      "place": "8",
-      "team": "Hyde Lions",
-      "w": 0,
-      "l": 0,
-      "t": 0,
-      "pct": "--",
-      "streak": "--"
-    },
-    {
-      "place": "9",
       "team": "Cupertino Bears",
       "w": 0,
       "l": 0,
@@ -87,7 +69,7 @@
       "streak": "--"
     },
     {
-      "place": "10",
+      "place": "7",
       "team": "Blach Falcons",
       "w": 0,
       "l": 1,
@@ -96,8 +78,35 @@
       "streak": "Lost 1"
     },
     {
-      "place": "11",
+      "place": "8",
+      "team": "Columbia Bulldogs",
+      "w": 0,
+      "l": 1,
+      "t": 0,
+      "pct": "0.000",
+      "streak": "Lost 1"
+    },
+    {
+      "place": "9",
       "team": "Sunnyvale Spartans",
+      "w": 0,
+      "l": 1,
+      "t": 0,
+      "pct": "0.000",
+      "streak": "Lost 1"
+    },
+    {
+      "place": "10",
+      "team": "Egan Vikings",
+      "w": 0,
+      "l": 1,
+      "t": 0,
+      "pct": "0.000",
+      "streak": "Lost 1"
+    },
+    {
+      "place": "11",
+      "team": "Graham Bears",
       "w": 0,
       "l": 1,
       "t": 0,
