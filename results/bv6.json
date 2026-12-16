@@ -1,30 +1,21 @@
 {
   "id": "bv6",
   "label": "6th Boys Volleyball",
-  "fetchedAt": "2026-08-21T05:07:01.745Z",
+  "fetchedAt": "2026-12-16T01:11:17.252Z",
   "sourceUrl": "https://valleyal.org/schedule/731406/6th-grade",
   "results": [],
   "standings": [
     {
-      "place": "",
-      "team": "Columbia Bulldogs",
-      "w": 0,
+      "place": "1",
+      "team": "Lawson Lightning",
+      "w": 1,
       "l": 0,
       "t": 0,
-      "pct": "--",
-      "streak": "--"
+      "pct": "1.000",
+      "streak": "Won 1"
     },
     {
-      "place": "",
-      "team": "Crittenden Panthers",
-      "w": 0,
-      "l": 0,
-      "t": 0,
-      "pct": "--",
-      "streak": "--"
-    },
-    {
-      "place": "",
+      "place": "2",
       "team": "Cupertino Bears",
       "w": 0,
       "l": 0,
@@ -33,43 +24,7 @@
       "streak": "--"
     },
     {
-      "place": "",
-      "team": "Graham Bears",
-      "w": 0,
-      "l": 0,
-      "t": 0,
-      "pct": "--",
-      "streak": "--"
-    },
-    {
-      "place": "",
-      "team": "Hyde Lions",
-      "w": 0,
-      "l": 0,
-      "t": 0,
-      "pct": "--",
-      "streak": "--"
-    },
-    {
-      "place": "",
-      "team": "Kennedy Cougars",
-      "w": 0,
-      "l": 0,
-      "t": 0,
-      "pct": "--",
-      "streak": "--"
-    },
-    {
-      "place": "",
-      "team": "Lawson Lightning",
-      "w": 0,
-      "l": 0,
-      "t": 0,
-      "pct": "--",
-      "streak": "--"
-    },
-    {
-      "place": "",
+      "place": "3",
       "team": "Miller Mustangs",
       "w": 0,
       "l": 0,
@@ -78,13 +33,58 @@
       "streak": "--"
     },
     {
-      "place": "",
-      "team": "Sunnyvale Spartans",
+      "place": "4",
+      "team": "Kennedy Cougars",
       "w": 0,
       "l": 0,
       "t": 0,
       "pct": "--",
       "streak": "--"
+    },
+    {
+      "place": "5",
+      "team": "Crittenden Panthers",
+      "w": 0,
+      "l": 0,
+      "t": 0,
+      "pct": "--",
+      "streak": "--"
+    },
+    {
+      "place": "6",
+      "team": "Columbia Bulldogs",
+      "w": 0,
+      "l": 0,
+      "t": 0,
+      "pct": "--",
+      "streak": "--"
+    },
+    {
+      "place": "7",
+      "team": "Graham Bears",
+      "w": 0,
+      "l": 0,
+      "t": 0,
+      "pct": "--",
+      "streak": "--"
+    },
+    {
+      "place": "8",
+      "team": "Hyde Lions",
+      "w": 0,
+      "l": 0,
+      "t": 0,
+      "pct": "--",
+      "streak": "--"
+    },
+    {
+      "place": "9",
+      "team": "Sunnyvale Spartans",
+      "w": 0,
+      "l": 1,
+      "t": 0,
+      "pct": "0.000",
+      "streak": "Lost 1"
     }
   ]
 }
