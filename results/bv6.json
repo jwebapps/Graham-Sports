@@ -1,7 +1,7 @@
 {
   "id": "bv6",
   "label": "6th Boys Volleyball",
-  "fetchedAt": "2026-12-16T21:44:06.441Z",
+  "fetchedAt": "2026-12-17T02:25:15.330Z",
   "sourceUrl": "https://valleyal.org/schedule/731406/6th-grade",
   "results": [
     {
@@ -9,6 +9,14 @@
       "opp": "Hyde Lions",
       "us": 1,
       "them": 3,
+      "result": null,
+      "status": "final"
+    },
+    {
+      "date": "2026-12-16T16:00:00-08:00",
+      "opp": "Cupertino Bears",
+      "us": 1,
+      "them": 2,
       "result": null,
       "status": "final"
     }
@@ -25,7 +33,7 @@
     },
     {
       "place": "2",
-      "team": "Hyde Lions",
+      "team": "Cupertino Bears",
       "w": 1,
       "l": 0,
       "t": 0,
@@ -34,12 +42,12 @@
     },
     {
       "place": "3",
-      "team": "Cupertino Bears",
-      "w": 0,
+      "team": "Hyde Lions",
+      "w": 1,
       "l": 0,
       "t": 0,
-      "pct": "--",
-      "streak": "--"
+      "pct": "1.000",
+      "streak": "Won 1"
     },
     {
       "place": "4",
@@ -90,10 +98,10 @@
       "place": "9",
       "team": "Graham Bears",
       "w": 0,
-      "l": 1,
+      "l": 2,
       "t": 0,
       "pct": "0.000",
-      "streak": "Lost 1"
+      "streak": "Lost 2"
     }
   ]
 }

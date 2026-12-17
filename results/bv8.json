@@ -1,7 +1,7 @@
 {
   "id": "bv8",
   "label": "8th Boys Volleyball",
-  "fetchedAt": "2026-12-16T21:44:05.962Z",
+  "fetchedAt": "2026-12-17T02:25:14.920Z",
   "sourceUrl": "https://valleyal.org/schedule/731404/8th-grade",
   "results": [
     {
@@ -44,23 +44,14 @@
     {
       "place": "4",
       "team": "Blach Falcons",
-      "w": 0,
+      "w": 1,
       "l": 0,
       "t": 0,
-      "pct": "--",
-      "streak": "--"
+      "pct": "1.000",
+      "streak": "Won 1"
     },
     {
       "place": "5",
-      "team": "Kennedy Cougars",
-      "w": 0,
-      "l": 0,
-      "t": 0,
-      "pct": "--",
-      "streak": "--"
-    },
-    {
-      "place": "6",
       "team": "Cupertino Bears",
       "w": 0,
       "l": 0,
@@ -69,7 +60,7 @@
       "streak": "--"
     },
     {
-      "place": "7",
+      "place": "6",
       "team": "Crittenden Panthers",
       "w": 0,
       "l": 0,
@@ -78,7 +69,7 @@
       "streak": "--"
     },
     {
-      "place": "8",
+      "place": "7",
       "team": "Hyde Lions",
       "w": 0,
       "l": 1,
@@ -87,8 +78,17 @@
       "streak": "Lost 1"
     },
     {
-      "place": "9",
+      "place": "8",
       "team": "Egan Vikings",
+      "w": 0,
+      "l": 1,
+      "t": 0,
+      "pct": "0.000",
+      "streak": "Lost 1"
+    },
+    {
+      "place": "9",
+      "team": "Kennedy Cougars",
       "w": 0,
       "l": 1,
       "t": 0,
