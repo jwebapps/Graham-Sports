@@ -1,9 +1,18 @@
 {
   "id": "gs67",
   "label": "6th/7th Girls Soccer",
-  "fetchedAt": "2026-12-16T21:44:06.972Z",
+  "fetchedAt": "2026-12-18T00:36:21.149Z",
   "sourceUrl": "https://valleyal.org/schedule/731408/6th7th-grade",
-  "results": [],
+  "results": [
+    {
+      "date": "2026-12-16T16:00:00-08:00",
+      "opp": "Cupertino Bears",
+      "us": 8,
+      "them": 0,
+      "result": null,
+      "status": "final"
+    }
+  ],
   "standings": [
     {
       "place": "1",
@@ -25,7 +34,7 @@
     },
     {
       "place": "3",
-      "team": "Sunnyvale Spartans",
+      "team": "Graham Bears",
       "w": 1,
       "l": 0,
       "t": 0,
@@ -34,7 +43,7 @@
     },
     {
       "place": "4",
-      "team": "Egan Vikings",
+      "team": "Sunnyvale Spartans",
       "w": 1,
       "l": 0,
       "t": 0,
@@ -43,6 +52,15 @@
     },
     {
       "place": "5",
+      "team": "Egan Vikings",
+      "w": 1,
+      "l": 0,
+      "t": 0,
+      "pct": "1.000",
+      "streak": "Won 1"
+    },
+    {
+      "place": "6",
       "team": "Kennedy Cougars",
       "w": 0,
       "l": 1,
@@ -51,17 +69,8 @@
       "streak": "Lost 1"
     },
     {
-      "place": "6",
-      "team": "Crittenden Panthers",
-      "w": 0,
-      "l": 0,
-      "t": 0,
-      "pct": "--",
-      "streak": "--"
-    },
-    {
       "place": "7",
-      "team": "Graham Bears",
+      "team": "Crittenden Panthers",
       "w": 0,
       "l": 0,
       "t": 0,
@@ -99,10 +108,10 @@
       "place": "11",
       "team": "Cupertino Bears",
       "w": 0,
-      "l": 0,
+      "l": 1,
       "t": 0,
-      "pct": "--",
-      "streak": "--"
+      "pct": "0.000",
+      "streak": "Lost 1"
     }
   ]
 }
