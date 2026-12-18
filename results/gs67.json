@@ -1,7 +1,7 @@
 {
   "id": "gs67",
   "label": "6th/7th Girls Soccer",
-  "fetchedAt": "2026-12-18T06:35:34.245Z",
+  "fetchedAt": "2026-12-18T18:54:43.534Z",
   "sourceUrl": "https://valleyal.org/schedule/731408/6th7th-grade",
   "results": [
     {
@@ -25,6 +25,24 @@
     },
     {
       "place": "2",
+      "team": "Columbia Bulldogs",
+      "w": 2,
+      "l": 0,
+      "t": 0,
+      "pct": "1.000",
+      "streak": "Won 2"
+    },
+    {
+      "place": "3",
+      "team": "Egan Vikings",
+      "w": 2,
+      "l": 0,
+      "t": 0,
+      "pct": "1.000",
+      "streak": "Won 2"
+    },
+    {
+      "place": "4",
       "team": "Kennedy Cougars",
       "w": 1,
       "l": 1,
@@ -33,16 +51,7 @@
       "streak": "Won 1"
     },
     {
-      "place": "3",
-      "team": "Columbia Bulldogs",
-      "w": 1,
-      "l": 0,
-      "t": 0,
-      "pct": "1.000",
-      "streak": "Won 1"
-    },
-    {
-      "place": "4",
+      "place": "5",
       "team": "Crittenden Panthers",
       "w": 1,
       "l": 0,
@@ -51,7 +60,7 @@
       "streak": "Won 1"
     },
     {
-      "place": "5",
+      "place": "6",
       "team": "Graham Bears",
       "w": 1,
       "l": 0,
@@ -60,7 +69,7 @@
       "streak": "Won 1"
     },
     {
-      "place": "6",
+      "place": "7",
       "team": "Sunnyvale Spartans",
       "w": 1,
       "l": 1,
@@ -69,22 +78,13 @@
       "streak": "Lost 1"
     },
     {
-      "place": "7",
-      "team": "Egan Vikings",
-      "w": 1,
-      "l": 0,
-      "t": 0,
-      "pct": "1.000",
-      "streak": "Won 1"
-    },
-    {
       "place": "8",
       "team": "Hyde Lions",
       "w": 0,
-      "l": 0,
+      "l": 1,
       "t": 0,
-      "pct": "--",
-      "streak": "--"
+      "pct": "0.000",
+      "streak": "Lost 1"
     },
     {
       "place": "9",
@@ -108,10 +108,10 @@
       "place": "11",
       "team": "Cupertino Bears",
       "w": 0,
-      "l": 1,
+      "l": 2,
       "t": 0,
       "pct": "0.000",
-      "streak": "Lost 1"
+      "streak": "Lost 2"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "gs78",
   "label": "7th/8th Girls Soccer",
-  "fetchedAt": "2026-12-18T06:35:34.015Z",
+  "fetchedAt": "2026-12-18T18:54:43.338Z",
   "sourceUrl": "https://valleyal.org/schedule/731407/7th8th-grade",
   "results": [
     {
@@ -16,6 +16,24 @@
   "standings": [
     {
       "place": "1",
+      "team": "Egan Vikings",
+      "w": 2,
+      "l": 0,
+      "t": 0,
+      "pct": "1.000",
+      "streak": "Won 2"
+    },
+    {
+      "place": "2",
+      "team": "Blach Falcons",
+      "w": 1,
+      "l": 0,
+      "t": 1,
+      "pct": "0.750",
+      "streak": "Won 1"
+    },
+    {
+      "place": "3",
       "team": "Kennedy Cougars",
       "w": 1,
       "l": 0,
@@ -24,7 +42,16 @@
       "streak": "Won 1"
     },
     {
-      "place": "2",
+      "place": "4",
+      "team": "Columbia Bulldogs",
+      "w": 1,
+      "l": 1,
+      "t": 0,
+      "pct": "0.500",
+      "streak": "Won 1"
+    },
+    {
+      "place": "5",
       "team": "Graham Bears",
       "w": 1,
       "l": 0,
@@ -33,16 +60,16 @@
       "streak": "Won 1"
     },
     {
-      "place": "3",
+      "place": "6",
       "team": "Lawson Lightning",
       "w": 1,
-      "l": 1,
+      "l": 2,
       "t": 0,
-      "pct": "0.500",
-      "streak": "Won 1"
+      "pct": "0.333",
+      "streak": "Lost 1"
     },
     {
-      "place": "4",
+      "place": "7",
       "team": "Sunnyvale Spartans",
       "w": 1,
       "l": 1,
@@ -51,40 +78,13 @@
       "streak": "Lost 1"
     },
     {
-      "place": "5",
-      "team": "Egan Vikings",
-      "w": 1,
-      "l": 0,
-      "t": 0,
-      "pct": "1.000",
-      "streak": "Won 1"
-    },
-    {
-      "place": "6",
+      "place": "8",
       "team": "Miller Mustangs",
       "w": 1,
       "l": 1,
       "t": 0,
       "pct": "0.500",
       "streak": "Won 1"
-    },
-    {
-      "place": "7",
-      "team": "Blach Falcons",
-      "w": 0,
-      "l": 0,
-      "t": 1,
-      "pct": "0.500",
-      "streak": "Tied 1"
-    },
-    {
-      "place": "8",
-      "team": "Columbia Bulldogs",
-      "w": 0,
-      "l": 1,
-      "t": 0,
-      "pct": "0.000",
-      "streak": "Lost 1"
     },
     {
       "place": "9",
@@ -99,19 +99,19 @@
       "place": "10",
       "team": "Hyde Lions",
       "w": 0,
-      "l": 1,
+      "l": 2,
       "t": 0,
       "pct": "0.000",
-      "streak": "Lost 1"
+      "streak": "Lost 2"
     },
     {
       "place": "11",
       "team": "Cupertino Bears",
       "w": 0,
-      "l": 0,
+      "l": 1,
       "t": 0,
-      "pct": "--",
-      "streak": "--"
+      "pct": "0.000",
+      "streak": "Lost 1"
     }
   ]
 }

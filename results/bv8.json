@@ -1,7 +1,7 @@
 {
   "id": "bv8",
   "label": "8th Boys Volleyball",
-  "fetchedAt": "2026-12-18T06:35:33.334Z",
+  "fetchedAt": "2026-12-18T18:54:42.750Z",
   "sourceUrl": "https://valleyal.org/schedule/731404/8th-grade",
   "results": [
     {
@@ -17,11 +17,11 @@
     {
       "place": "1",
       "team": "Lawson Lightning",
-      "w": 2,
+      "w": 3,
       "l": 0,
       "t": 0,
       "pct": "1.000",
-      "streak": "Won 2"
+      "streak": "Won 3"
     },
     {
       "place": "2",
@@ -34,15 +34,6 @@
     },
     {
       "place": "3",
-      "team": "Blach Falcons",
-      "w": 1,
-      "l": 0,
-      "t": 0,
-      "pct": "1.000",
-      "streak": "Won 1"
-    },
-    {
-      "place": "4",
       "team": "Cupertino Bears",
       "w": 1,
       "l": 0,
@@ -51,12 +42,21 @@
       "streak": "Won 1"
     },
     {
-      "place": "5",
+      "place": "4",
       "team": "Crittenden Panthers",
       "w": 1,
       "l": 0,
       "t": 0,
       "pct": "1.000",
+      "streak": "Won 1"
+    },
+    {
+      "place": "5",
+      "team": "Hyde Lions",
+      "w": 1,
+      "l": 1,
+      "t": 0,
+      "pct": "0.500",
       "streak": "Won 1"
     },
     {
@@ -70,11 +70,11 @@
     },
     {
       "place": "7",
-      "team": "Hyde Lions",
-      "w": 0,
+      "team": "Blach Falcons",
+      "w": 1,
       "l": 1,
       "t": 0,
-      "pct": "0.000",
+      "pct": "0.500",
       "streak": "Lost 1"
     },
     {
@@ -88,15 +88,6 @@
     },
     {
       "place": "9",
-      "team": "Columbia Bulldogs",
-      "w": 0,
-      "l": 1,
-      "t": 0,
-      "pct": "0.000",
-      "streak": "Lost 1"
-    },
-    {
-      "place": "10",
       "team": "Sunnyvale Spartans",
       "w": 0,
       "l": 1,
@@ -105,8 +96,17 @@
       "streak": "Lost 1"
     },
     {
-      "place": "11",
+      "place": "10",
       "team": "Egan Vikings",
+      "w": 0,
+      "l": 2,
+      "t": 0,
+      "pct": "0.000",
+      "streak": "Lost 2"
+    },
+    {
+      "place": "11",
+      "team": "Columbia Bulldogs",
       "w": 0,
       "l": 2,
       "t": 0,
