@@ -1,7 +1,7 @@
 {
   "id": "bv8",
   "label": "8th Boys Volleyball",
-  "fetchedAt": "2026-12-18T18:54:42.750Z",
+  "fetchedAt": "2026-12-18T22:47:49.493Z",
   "sourceUrl": "https://valleyal.org/schedule/731404/8th-grade",
   "results": [
     {
@@ -80,23 +80,14 @@
     {
       "place": "8",
       "team": "Kennedy Cougars",
-      "w": 0,
+      "w": 1,
       "l": 1,
       "t": 0,
-      "pct": "0.000",
-      "streak": "Lost 1"
+      "pct": "0.500",
+      "streak": "Won 1"
     },
     {
       "place": "9",
-      "team": "Sunnyvale Spartans",
-      "w": 0,
-      "l": 1,
-      "t": 0,
-      "pct": "0.000",
-      "streak": "Lost 1"
-    },
-    {
-      "place": "10",
       "team": "Egan Vikings",
       "w": 0,
       "l": 2,
@@ -105,8 +96,17 @@
       "streak": "Lost 2"
     },
     {
-      "place": "11",
+      "place": "10",
       "team": "Columbia Bulldogs",
+      "w": 0,
+      "l": 2,
+      "t": 0,
+      "pct": "0.000",
+      "streak": "Lost 2"
+    },
+    {
+      "place": "11",
+      "team": "Sunnyvale Spartans",
       "w": 0,
       "l": 2,
       "t": 0,
