@@ -1,7 +1,7 @@
 {
   "id": "bv6",
   "label": "6th Boys Volleyball",
-  "fetchedAt": "2026-12-17T02:25:15.330Z",
+  "fetchedAt": "2026-12-18T06:35:33.781Z",
   "sourceUrl": "https://valleyal.org/schedule/731406/6th-grade",
   "results": [
     {
@@ -60,15 +60,6 @@
     },
     {
       "place": "5",
-      "team": "Kennedy Cougars",
-      "w": 0,
-      "l": 0,
-      "t": 0,
-      "pct": "--",
-      "streak": "--"
-    },
-    {
-      "place": "6",
       "team": "Crittenden Panthers",
       "w": 0,
       "l": 0,
@@ -77,8 +68,17 @@
       "streak": "--"
     },
     {
-      "place": "7",
+      "place": "6",
       "team": "Sunnyvale Spartans",
+      "w": 1,
+      "l": 1,
+      "t": 0,
+      "pct": "0.500",
+      "streak": "Won 1"
+    },
+    {
+      "place": "7",
+      "team": "Kennedy Cougars",
       "w": 0,
       "l": 1,
       "t": 0,

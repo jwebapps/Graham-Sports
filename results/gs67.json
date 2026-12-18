@@ -1,7 +1,7 @@
 {
   "id": "gs67",
   "label": "6th/7th Girls Soccer",
-  "fetchedAt": "2026-12-18T00:36:21.149Z",
+  "fetchedAt": "2026-12-18T06:35:34.245Z",
   "sourceUrl": "https://valleyal.org/schedule/731408/6th7th-grade",
   "results": [
     {
@@ -17,14 +17,23 @@
     {
       "place": "1",
       "team": "Blach Falcons",
-      "w": 1,
+      "w": 2,
       "l": 0,
       "t": 0,
       "pct": "1.000",
-      "streak": "Won 1"
+      "streak": "Won 2"
     },
     {
       "place": "2",
+      "team": "Kennedy Cougars",
+      "w": 1,
+      "l": 1,
+      "t": 0,
+      "pct": "0.500",
+      "streak": "Won 1"
+    },
+    {
+      "place": "3",
       "team": "Columbia Bulldogs",
       "w": 1,
       "l": 0,
@@ -33,17 +42,8 @@
       "streak": "Won 1"
     },
     {
-      "place": "3",
-      "team": "Graham Bears",
-      "w": 1,
-      "l": 0,
-      "t": 0,
-      "pct": "1.000",
-      "streak": "Won 1"
-    },
-    {
       "place": "4",
-      "team": "Sunnyvale Spartans",
+      "team": "Crittenden Panthers",
       "w": 1,
       "l": 0,
       "t": 0,
@@ -52,7 +52,7 @@
     },
     {
       "place": "5",
-      "team": "Egan Vikings",
+      "team": "Graham Bears",
       "w": 1,
       "l": 0,
       "t": 0,
@@ -61,21 +61,21 @@
     },
     {
       "place": "6",
-      "team": "Kennedy Cougars",
-      "w": 0,
+      "team": "Sunnyvale Spartans",
+      "w": 1,
       "l": 1,
       "t": 0,
-      "pct": "0.000",
+      "pct": "0.500",
       "streak": "Lost 1"
     },
     {
       "place": "7",
-      "team": "Crittenden Panthers",
-      "w": 0,
+      "team": "Egan Vikings",
+      "w": 1,
       "l": 0,
       "t": 0,
-      "pct": "--",
-      "streak": "--"
+      "pct": "1.000",
+      "streak": "Won 1"
     },
     {
       "place": "8",
@@ -90,19 +90,19 @@
       "place": "9",
       "team": "Lawson Lightning",
       "w": 0,
-      "l": 2,
+      "l": 3,
       "t": 0,
       "pct": "0.000",
-      "streak": "Lost 2"
+      "streak": "Lost 3"
     },
     {
       "place": "10",
       "team": "Miller Mustangs",
       "w": 0,
-      "l": 1,
+      "l": 2,
       "t": 0,
       "pct": "0.000",
-      "streak": "Lost 1"
+      "streak": "Lost 2"
     },
     {
       "place": "11",
